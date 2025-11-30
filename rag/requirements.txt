@@ -1,0 +1,4 @@
+nomic
+faiss-cpu
+numpy
+openai   # we’ll use later for GPT-4 queries

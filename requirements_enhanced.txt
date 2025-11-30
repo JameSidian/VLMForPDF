@@ -1,0 +1,41 @@
+# Enhanced Drawing Extraction Requirements
+
+# Core dependencies (same as original)
+pdf2image>=1.16.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+pyyaml>=6.0
+jsonschema>=4.17.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# PDF processing
+PyMuPDF>=1.23.0
+pdfminer.six>=20221105
+
+# LLM clients
+openai>=1.0.0                    # Required - GPT-4o
+
+# Optional: Multi-model support
+anthropic>=0.18.0                # Optional - Claude 3.5 Sonnet (RECOMMENDED)
+google-generativeai>=0.3.0       # Optional - Gemini 1.5 Pro
+
+# Retry logic
+tenacity>=8.2.0                  # For API retries
+
+# Optional: Better OCR
+# paddleocr>=2.7.0               # Uncomment if using PaddleOCR
+# easyocr>=1.7.0                 # Uncomment if using EasyOCR
+
+# System dependencies (install separately):
+# - Tesseract OCR
+#   macOS: brew install tesseract
+#   Linux: apt-get install tesseract-ocr
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#
+# - Poppler (for pdf2image)
+#   macOS: brew install poppler
+#   Linux: apt-get install poppler-utils
+#   Windows: https://github.com/oschwartz10612/poppler-windows
+
+

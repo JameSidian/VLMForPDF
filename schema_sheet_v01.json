@@ -1,0 +1,146 @@
+{
+  "type": "object",
+  "properties": {
+    "doc": {
+      "type": "object",
+      "properties": {
+        "file": {"type": "string", "description": "Source PDF file name"},
+        "project": {"type": ["string", "null"], "description": "Optional project identifier"},
+        "unit_hint": {"type": ["string", "null"], "description": "Unit system if known (e.g. imperial, metric)"},
+        "page_size": {
+          "type": ["array", "null"],
+          "items": {"type": "number"},
+          "description": "Width and height in points/pixels"
+        }
+      }
+    },
+    "sheet": {
+      "type": "object",
+      "properties": {
+        "id": {"type": ["string", "null"], "description": "Sheet number (e.g. S1.1)"},
+        "title": {"type": ["string", "null"], "description": "Sheet title (e.g. GROUND FLOOR PLAN)"},
+        "index": {"type": ["integer", "null"], "description": "Page index"},
+        "rev": {"type": ["string", "null"], "description": "Revision information if present"}
+      }
+    },
+    "overview": {
+      "type": "object",
+      "properties": {
+        "nl_summary": {
+          "type": ["string", "null"],
+          "description": "High-level paragraph summarizing what this sheet shows, key design features, and contents"
+        },
+        "key_items": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "List of key elements found on this sheet"
+        }
+      }
+    },
+    "views": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"type": "string", "description": "plan, section, detail, elevation, etc."},
+          "title": {"type": ["string", "null"]},
+          "scale": {"type": ["string", "null"]},
+          "bbox": {
+            "type": ["array", "null"],
+            "items": {"type": "number"},
+            "description": "Bounding box of view in page coordinates"
+          },
+          "nl_summary": {
+            "type": ["string", "null"],
+            "description": "Short sentence describing what this view shows"
+          }
+        },
+        "required": ["id", "type"]
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"type": "string", "description": "schedule, table, symbol, etc."},
+          "attrs": {"type": "object"},
+          "source": {"type": "object"},
+          "nl_summary": {
+            "type": ["string", "null"],
+            "description": "Sentence summarizing the purpose and content of this entity"
+          }
+        },
+        "required": ["id", "type"]
+      }
+    },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"},
+          "value": {"type": ["number", "null"]},
+          "unit": {"type": ["string", "null"]},
+          "applies_to_view_ids": {"type": "array", "items": {"type": "string"}},
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {"type": "string"},
+                "ref": {"type": "string"},
+                "role": {"type": "string"}
+              }
+            }
+          },
+          "explanation": {
+            "type": ["string", "null"],
+            "description": "Plain text description of what this dimension refers to"
+          },
+          "nl_summary": {
+            "type": ["string", "null"],
+            "description": "Human-readable sentence restating the dimension with context"
+          }
+        },
+        "required": ["id", "text"]
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"},
+          "applies_to_view_ids": {"type": "array", "items": {"type": "string"}},
+          "nl_summary": {
+            "type": ["string", "null"],
+            "description": "Short paraphrase of the note in natural language"
+          }
+        },
+        "required": ["id", "text"]
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {"type": "string"},
+          "from": {"type": "string"},
+          "to": {"type": "string"}
+        },
+        "required": ["type", "from", "to"]
+      }
+    },
+    "confidences": {
+      "type": "object",
+      "description": "Optional confidence scores for extracted objects",
+      "additionalProperties": {"type": "number"}
+    }
+  }
+}

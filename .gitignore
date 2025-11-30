@@ -1,0 +1,49 @@
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+work/
+out/
+in/
+*.pdf
+*.s2k
+*.xlsx
+Embeddings/
+rag/Embeddings/
+rag/chunks/
+rag/all_chunks.json
+
+# Config files with API keys (users should create their own)
+config.yaml
+config_enhanced.yaml
+
+# Old/backup files
+Z_old/
+
+
