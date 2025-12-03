@@ -47,6 +47,6 @@ config_enhanced.yaml
 Z_old/
 
 # Large screenshot files
-trial/pdf_screenshots/screenshots/*.png
+trial/pdf_screenshots/screenshots/
 
 
