@@ -1,0 +1,62 @@
+{
+  "region_label": "Top connection detail showing diagonal bracing and blocking",
+  "region_type": "detail",
+  "structural_members": [
+    {
+      "member_type": "2x6 Diagonal Brace",
+      "description": "Continuous diagonal brace installed at approximately 45-degree angles",
+      "dimensions": "2x6",
+      "material": null,
+      "quantity": null,
+      "location": "Diagonal across wall section"
+    },
+    {
+      "member_type": "2-Ply Solid Blocking",
+      "description": "Blocking between studs",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Between studs"
+    },
+    {
+      "member_type": "3-Ply Solid Blocking",
+      "description": "Blocking between studs",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Between studs"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Nails used for fastening braces and blocking",
+      "hardware": [
+        "3-1/2\" common spiral nails"
+      ],
+      "specifications": "(2) nails into each stud, (12) nails each brace, (6) nails through face, (3) nails through stud into each end of block",
+      "load_transfer": "Load transferred through nailed connections"
+    }
+  ],
+  "materials": [],
+  "dimensions": [],
+  "reinforcement": [],
+  "general_notes": [
+    "2x6 brace is to be continuous and end at stud connection to plate.",
+    "Do not notch braces into studs.",
+    "Install braces at approximately 45-degree angles.",
+    "Minimum nail spacing of 1-1/4\"."
+  ],
+  "details": [
+    {
+      "detail_type": "Top connection detail",
+      "description": "Detail showing the installation of diagonal braces and blocking with specified nailing patterns"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing detail shows a top connection with 2x6 diagonal braces installed at approximately 45-degree angles. The braces are continuous and end at the stud connection to the plate. Blocking is provided between studs with specified nailing patterns for both braces and blocking. General notes specify installation requirements and restrictions.",
+  "image_path": "my_crops\\region_02_TOP_CONNECTION.png",
+  "image_filename": "region_02_TOP_CONNECTION.png"
+}

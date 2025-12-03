@@ -1,0 +1,68 @@
+{
+  "region_label": "Roof truss framing plan",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Roof trusses spanning the entire plan",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": "Numerous, covering the entire roof area",
+      "location": "Throughout the roof plan"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Truss connection",
+      "description": "Connections between trusses and supporting elements",
+      "hardware": [
+        "Plates",
+        "Nails"
+      ],
+      "specifications": "Not specified",
+      "load_transfer": "Transfers roof loads to supporting walls"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "Not specified",
+      "description": "Used for roof trusses"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Truss spacing",
+      "value": "Not specified",
+      "description": "Spacing between roof trusses"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Roof truss framing plan",
+    "Ensure all trusses are properly aligned and secured"
+  ],
+  "details": [
+    {
+      "detail_type": "Truss layout",
+      "description": "Layout of roof trusses across the plan"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing is a roof truss framing plan, primarily utilizing wood as the main structural material. The plan shows a layout of roof trusses spanning the entire area, designed to support the roof structure. The trusses are connected using plates and nails, ensuring the transfer of roof loads to the supporting walls. Although specific dimensions and spacing are not detailed, the plan indicates a comprehensive arrangement of trusses to cover the roof area effectively. General notes emphasize the importance of proper alignment and securing of trusses. The plan does not specify reinforcement details, load information, or code references, focusing instead on the overall truss layout and connection methods. The drawing serves as a guide for constructing the roof structure, ensuring stability and load distribution across the building.",
+  "image_path": "trial\\good_screenshots\\S2.0 B.png",
+  "image_filename": "S2.0 B.png"
+}

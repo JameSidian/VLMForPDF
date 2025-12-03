@@ -1,0 +1,90 @@
+{
+  "region_label": "Bottom connection detail showing truss and post connections",
+  "region_type": "section",
+  "structural_members": [
+    {
+      "member_type": "2x6 bracing",
+      "description": "Bracing connection",
+      "dimensions": "2x6",
+      "material": null,
+      "quantity": 2,
+      "location": "Bracing connection section"
+    },
+    {
+      "member_type": "Roof truss",
+      "description": "Bearing directly onto post below",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Roof section"
+    },
+    {
+      "member_type": "6x6 post",
+      "description": "Post supporting roof truss",
+      "dimensions": "6x6",
+      "material": null,
+      "quantity": null,
+      "location": "Post below roof truss"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Wedge anchor",
+      "description": "Anchor at each brace location",
+      "hardware": [
+        "1/2\" dia. x 6\" lg. wedge anchor"
+      ],
+      "specifications": "2 anchors per location",
+      "load_transfer": "Transfers load from brace to structure"
+    },
+    {
+      "connection_type": "Nailed connection",
+      "description": "Truss uplift scab with nailing",
+      "hardware": [
+        "3-1/2\" nails",
+        "Simpson uplift clips"
+      ],
+      "specifications": "20 nails, 10 per side",
+      "load_transfer": "Transfers uplift forces from truss to post"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Plastic",
+      "specification": "Heavy plastic",
+      "description": "Protects truss from ACQ treated wood"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Post spacing",
+      "value": "6\"",
+      "description": "Spacing between truss and post"
+    },
+    {
+      "dimension_type": "Beam notch",
+      "value": "4\"",
+      "description": "Notch for beam ply for 6x6 posts"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Protect truss from ACQ treated wood with heavy plastic (typical).",
+    "Truss uplift scab complete with nailing as shown into truss and post or Simpson uplift clips per truss manufacturer (typical).",
+    "Trusses between post secure uplift scab with (20, 10 per) 3-1/2\" nails or Simpson uplift clips per truss manufacturer (typical).",
+    "Notch one beam ply for 6x6 posts.",
+    "Notch two beam ply's for 6x8 posts."
+  ],
+  "details": [
+    {
+      "detail_type": "Truss bearing detail",
+      "description": "Roof truss bearing directly onto post below"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section details the bottom connection of a roof truss system, showing the use of 2x6 bracing, 6x6 posts, and specific connection methods including wedge anchors and nailed uplift scabs. Protective measures against ACQ treated wood are specified, and detailed instructions for notching beams for post installation are provided.",
+  "image_path": "my_crops\\region_03_BOTTOM_CONNECTION.png",
+  "image_filename": "region_03_BOTTOM_CONNECTION.png"
+}

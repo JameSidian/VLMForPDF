@@ -1,0 +1,115 @@
+{
+  "type": "object",
+  "properties": {
+    "document": {
+      "type": "object",
+      "properties": {
+        "file": {"type": "string"},
+        "file_name": {"type": "string"},
+        "total_pages": {"type": "integer"},
+        "project_type": {"type": ["string", "null"], "enum": ["industrial", "commercial", "residential", "mixed", null]},
+        "client": {"type": ["string", "null"]},
+        "location": {"type": ["string", "null"]}
+      },
+      "required": ["file", "file_name"]
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "page_number": {"type": "integer"},
+        "page_id": {"type": "string"},
+        "summary": {"type": ["string", "null"], "description": "Detailed summary of the entire page"},
+        "overview": {
+          "type": "object",
+          "properties": {
+            "key_elements": {"type": "array", "items": {"type": "string"}},
+            "drawing_type": {"type": ["string", "null"], "enum": ["plan", "elevation", "section", "detail", "schedule", "notes", "general", null]},
+            "scale": {"type": ["string", "null"]}
+          }
+        }
+      },
+      "required": ["page_number", "page_id"]
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "image_id": {"type": "string"},
+          "image_path": {"type": "string"},
+          "image_type": {"type": "string", "enum": ["full_page", "crop", "element"]},
+          "linked_to_page": {"type": "integer", "description": "Page number this image belongs to"},
+          "linked_to_pdf": {"type": "string", "description": "PDF file name this image belongs to"},
+          "summary": {"type": ["string", "null"], "description": "Detailed summary of this specific image/crop"},
+          "structural_analysis": {
+            "type": "object",
+            "properties": {
+              "lateral_resisting_system": {
+                "type": ["string", "null"],
+                "enum": ["bracing", "shearwall", "moment_frame", "mixed", null],
+                "description": "Type of lateral resisting system visible"
+              },
+              "details_and_features": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["retaining_wall", "underpinning", "atrium", "attachment", "moment_connection", "foundation", "column", "beam", "slab", "other"]
+                },
+                "description": "Key structural features and details visible"
+              },
+              "materials": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["wood", "steel", "concrete", "composite", "masonry", "other"]
+                },
+                "description": "Materials identified in the image"
+              },
+              "sections": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["w_members", "glulam", "concrete_beams", "floating_slab", "trusses", "joists", "columns", "footings", "walls", "other"]
+                },
+                "description": "Structural sections and members visible"
+              },
+              "levels": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": ["ground_level", "level_1", "level_2", "roof", "basement", "mezzanine", "other"]
+                },
+                "description": "Building levels referenced or shown"
+              },
+              "dimensions": {
+                "type": ["string", "null"],
+                "description": "Key dimensions mentioned or visible"
+              },
+              "notes": {
+                "type": ["string", "null"],
+                "description": "Additional structural notes or observations"
+              }
+            }
+          },
+          "bbox": {
+            "type": ["array", "null"],
+            "items": {"type": "number"},
+            "description": "Bounding box coordinates [x, y, width, height] if this is a crop"
+          }
+        },
+        "required": ["image_id", "image_path", "image_type", "linked_to_page", "linked_to_pdf"]
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "extraction_timestamp": {"type": "string"},
+        "processing_mode": {"type": "string"},
+        "dpi": {"type": "integer"}
+      }
+    }
+  },
+  "required": ["document", "page", "images"]
+}
+
+

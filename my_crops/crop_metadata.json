@@ -1,0 +1,117 @@
+{
+  "source_json": "trial/test_output/Page 5_page_001_bboxes.json",
+  "pdf_path": "trial\\pdf docs\\Page 5.pdf",
+  "page_index": 0,
+  "crop_dpi": 200,
+  "total_regions": 6,
+  "cropped_files": [
+    {
+      "region_id": "region_01",
+      "label": "BUILDING SECTION - BARN",
+      "type": "section",
+      "output_path": "my_crops\\region_01_BUILDING_SECTION_-_BARN.png",
+      "image_bbox": [
+        81,
+        61,
+        1836,
+        1071
+      ],
+      "pdf_bbox": [
+        34.305882352941175,
+        25.83529411764706,
+        777.6,
+        453.59999999999997
+      ]
+    },
+    {
+      "region_id": "region_02",
+      "label": "TOP CONNECTION",
+      "type": "detail",
+      "output_path": "my_crops\\region_02_TOP_CONNECTION.png",
+      "image_bbox": [
+        2244,
+        61,
+        1632,
+        765
+      ],
+      "pdf_bbox": [
+        950.4,
+        25.83529411764706,
+        691.2,
+        324.0
+      ]
+    },
+    {
+      "region_id": "region_03",
+      "label": "BOTTOM CONNECTION",
+      "type": "detail",
+      "output_path": "my_crops\\region_03_BOTTOM_CONNECTION.png",
+      "image_bbox": [
+        2244,
+        856,
+        1632,
+        612
+      ],
+      "pdf_bbox": [
+        950.4,
+        362.54117647058825,
+        691.2,
+        259.2
+      ]
+    },
+    {
+      "region_id": "region_04",
+      "label": "TRUSS BRACING",
+      "type": "section",
+      "output_path": "my_crops\\region_04_TRUSS_BRACING.png",
+      "image_bbox": [
+        81,
+        1224,
+        3876,
+        918
+      ],
+      "pdf_bbox": [
+        34.305882352941175,
+        518.4,
+        1641.6,
+        388.8
+      ]
+    },
+    {
+      "region_id": "region_05",
+      "label": "BASE CONNECTION",
+      "type": "detail",
+      "output_path": "my_crops\\region_05_BASE_CONNECTION.png",
+      "image_bbox": [
+        2244,
+        2142,
+        1632,
+        612
+      ],
+      "pdf_bbox": [
+        950.4,
+        907.1999999999999,
+        691.2,
+        259.2
+      ]
+    },
+    {
+      "region_id": "region_06",
+      "label": "TITLE BLOCK",
+      "type": "title_block",
+      "output_path": "my_crops\\region_06_TITLE_BLOCK.png",
+      "image_bbox": [
+        3468,
+        2601,
+        530,
+        397
+      ],
+      "pdf_bbox": [
+        1468.8,
+        1101.6,
+        224.47058823529412,
+        168.14117647058822
+      ]
+    }
+  ]
+}

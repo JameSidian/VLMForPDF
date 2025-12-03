@@ -1,0 +1,85 @@
+{
+  "region_label": "Proposed beam connection detail",
+  "region_type": "section",
+  "section_number": "S4.0",
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Treated wood",
+  "structural_members": [
+    {
+      "member_type": "Pre-engineered roof trusses",
+      "description": "Roof trusses as per plan",
+      "dimensions": null,
+      "material": "Treated wood",
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "Post",
+      "description": "Post as per plan",
+      "dimensions": null,
+      "material": "Treated wood",
+      "quantity": null,
+      "location": "Below trusses"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Truss uplift scab with nailing",
+      "hardware": [
+        "3-1/2\" common spiral nails",
+        "#4 common spikes"
+      ],
+      "specifications": "Minimum nail spacing as shown",
+      "load_transfer": "Uplift clips per truss manufacturer"
+    },
+    {
+      "connection_type": "Simpson post base connection",
+      "description": "Post base per schedule",
+      "hardware": [
+        "Simpson uplift clips"
+      ],
+      "specifications": "Per truss manufacturer",
+      "load_transfer": "Directly onto post below"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "ACQ treated",
+      "description": "Used for trusses and posts"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Overhang",
+      "value": "As per plan",
+      "description": "Roof truss overhang"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Protect truss from ACQ treated wood with heavy plastic (typ.)",
+    "Fasteners into treated lumber shall be ACQ rated"
+  ],
+  "details": [
+    {
+      "detail_type": "Beam connection detail",
+      "description": "Proposed beam connection detail with uplift scab and nailing"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section labeled 'S4.0' provides a detailed view of a proposed beam connection, focusing on the structural integration of pre-engineered roof trusses and supporting posts. The primary material used is ACQ treated wood, ensuring durability and resistance to environmental factors. The drawing highlights the use of roof trusses bearing directly onto posts below, with uplift scabs and nailing as specified by the truss manufacturer. Connections are primarily nailed, utilizing 3-1/2\" common spiral nails and #4 common spikes, with minimum nail spacing detailed in the plan. Simpson uplift clips are employed for additional support, ensuring secure load transfer. The posts are anchored using Simpson post bases, with the outside of the post flush with the outside of the concrete, specifically on the curtain side. Protective measures include covering trusses with heavy plastic to prevent ACQ treatment damage. The drawing specifies that fasteners into treated lumber must be ACQ rated, ensuring compatibility and structural integrity. Overhang dimensions are to be determined as per the plan, providing flexibility in design. This section does not specify a particular room type, focusing instead on the structural elements and their connections. Overall, the detail emphasizes robust construction practices, ensuring stability and compliance with manufacturer guidelines.",
+  "image_path": "trial\\good_screenshots\\S3.0G.png",
+  "image_filename": "S3.0G.png"
+}

@@ -1,0 +1,80 @@
+{
+  "region_label": "North elevation of a building structure",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "U/S Truss",
+      "dimensions": "17'-6\"",
+      "material": "Prefinished metal",
+      "quantity": null,
+      "location": "Roof structure"
+    },
+    {
+      "member_type": "Brace",
+      "description": "Double 2x6 brace E/W",
+      "dimensions": null,
+      "material": "Wood",
+      "quantity": 2,
+      "location": "Wall structure"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Cladding",
+      "specification": "Prefinished metal",
+      "description": "Exterior wall cladding"
+    },
+    {
+      "material_type": "Foundation",
+      "specification": "Concrete",
+      "description": "Existing concrete foundation"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building width",
+      "value": "24'-0\"",
+      "description": "Width of the building"
+    },
+    {
+      "dimension_type": "Building height",
+      "value": "12'-0\"",
+      "description": "Height of the building"
+    },
+    {
+      "dimension_type": "Roof slope",
+      "value": "4:12",
+      "description": "Slope of the roof"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough & vented soffit (per owner).",
+    "Prefinished metal cladding (per owner)."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing concrete foundation"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing represents the north elevation of a building structure, primarily utilizing prefinished metal as the main material. The building features a roof with a 4:12 slope, supported by trusses at a height of 17'-6\". The structure's width is 24'-0\" with a height of 12'-0\". The exterior walls are clad with prefinished metal, as specified by the owner. The foundation is an existing concrete structure, providing stability to the building. Structural members include trusses for the roof and double 2x6 wood braces oriented east-west for additional wall support. Prefinished metal fascia, eavestrough, and vented soffit are also specified, indicating attention to both aesthetic and functional aspects of the building's exterior. The drawing does not specify any particular connection types or reinforcement details, focusing instead on the overall structural layout and material specifications. No specific room type is identified, as this is an exterior elevation view. The drawing includes general notes on the materials and finishes, emphasizing the owner's preferences for the metal cladding and fascia. Overall, the elevation provides a clear depiction of the building's structural and material characteristics, highlighting the use of metal and concrete in its construction.",
+  "image_path": "trial\\good_screenshots\\new\\image5.png",
+  "image_filename": "image5.png"
+}

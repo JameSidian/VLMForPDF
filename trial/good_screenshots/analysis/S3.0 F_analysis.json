@@ -1,0 +1,94 @@
+{
+  "region_label": "Bracing connection detail showing top and bottom connections",
+  "region_type": "section",
+  "section_number": "S3.0 F",
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "2x4 diagonal brace",
+      "description": "Diagonal bracing member",
+      "dimensions": "2x4",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Across the wall section"
+    },
+    {
+      "member_type": "2x4 stud",
+      "description": "Vertical wall stud",
+      "dimensions": "2x4",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Wall section"
+    },
+    {
+      "member_type": "2x4 plate",
+      "description": "Horizontal top and bottom plate",
+      "dimensions": "2x4",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Top and bottom of wall"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Nailed connection between brace and studs",
+      "hardware": [
+        "3-1/2\" common spiral nails"
+      ],
+      "specifications": "3 nails through brace into each stud",
+      "load_transfer": "Load transferred through nails"
+    },
+    {
+      "connection_type": "Wedge anchor connection",
+      "description": "Anchor connection at brace location",
+      "hardware": [
+        "1/2\" x 4\" wedge anchor"
+      ],
+      "specifications": "Anchor at each brace location",
+      "load_transfer": "Load transferred to foundation"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": null,
+      "description": "Used for studs, plates, and braces"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Nail spacing",
+      "value": "5-1/2\"",
+      "description": "Minimum nail spacing for braces"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Brace to be continuous and end stud connection to plate",
+    "Do not notch braces into studs",
+    "Install braces at approximately 45 degrees",
+    "Minimum nail spacing of 5-1/2\""
+  ],
+  "details": [
+    {
+      "detail_type": "Bracing connection",
+      "description": "Detail of top and bottom bracing connections with nail and anchor specifications"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section labeled 'S3.0 F' illustrates a bracing connection detail, focusing on the top and bottom connections of a wall section. The primary material used is wood, specifically for the 2x4 diagonal braces, studs, and plates. The section shows a continuous 2x4 diagonal brace installed at approximately 45 degrees, with specific instructions to avoid notching into studs. The brace is connected to the studs using 3-1/2\" common spiral nails, with three nails driven through the brace into each stud. The top and bottom plates are also 2x4 wood members. A critical connection detail includes the use of 1/2\" x 4\" wedge anchors at each brace location, ensuring stability and load transfer to the foundation. The drawing specifies a minimum nail spacing of 5-1/2\" for the braces. General notes emphasize the continuity of the brace and the importance of proper nail spacing. This section does not specify a particular room type, as it focuses on structural connections rather than interior spaces. The detail provides comprehensive information on the construction and installation of bracing elements, ensuring structural integrity and compliance with design specifications.",
+  "image_path": "trial\\good_screenshots\\S3.0 F.png",
+  "image_filename": "S3.0 F.png"
+}

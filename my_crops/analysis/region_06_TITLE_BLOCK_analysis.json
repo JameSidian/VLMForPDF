@@ -1,0 +1,17 @@
+{
+  "region_label": "Title block for a project titled 'Schoonderwoerd Beef Barn'",
+  "region_type": "title_block",
+  "structural_members": [],
+  "connections": [],
+  "materials": [],
+  "dimensions": [],
+  "reinforcement": [],
+  "general_notes": [],
+  "details": [],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "This is the title block for a project named 'Schoonderwoerd Beef Barn' located at 3867 Road 179, Dublin. The client is Pat Schoonderwoerd. The drawing title is 'Building Sections & Details'. It was drawn by RS and designed by AGRES. The scale is 'As Noted'. The project number is 25-02-188, and the sheet number is S4.0. The date on the drawing is 2025-06-01.",
+  "image_path": "my_crops\\region_06_TITLE_BLOCK.png",
+  "image_filename": "region_06_TITLE_BLOCK.png"
+}

@@ -1,0 +1,72 @@
+{
+  "region_label": "North elevation of a building showing structural and architectural details",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "Double 2x6 brace",
+      "description": "Bracing running east-west",
+      "dimensions": "2x6",
+      "material": "Wood",
+      "quantity": 2,
+      "location": "East-west direction"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Concrete",
+      "specification": "Existing concrete foundation",
+      "description": "Foundation material"
+    },
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished metal cladding",
+      "description": "Exterior cladding"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building width",
+      "value": "24'-0\"",
+      "description": "Width of the building"
+    },
+    {
+      "dimension_type": "Building height",
+      "value": "12'-0\"",
+      "description": "Height of the building"
+    },
+    {
+      "dimension_type": "Overhang",
+      "value": "2'-0\"",
+      "description": "Roof overhang"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough & vented soffit (per owner).",
+    "Prefinished metal cladding (per owner)."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing concrete foundation"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The north elevation of the building showcases a structure with prefinished metal cladding and fascia, indicating a modern exterior finish. The primary material used is prefinished metal, which is specified for both the cladding and fascia. The building features a double 2x6 brace running east-west, providing structural support. The existing concrete foundation supports the structure, ensuring stability. The building measures 24 feet in width and 12 feet in height, with a roof overhang of 2 feet. The elevation does not specify any particular room type, as it focuses on the exterior facade. The drawing includes general notes about the metal fascia, eavestrough, and vented soffit, all specified by the owner. No specific connection types or reinforcement details are visible in this elevation. The elevation provides a clear view of the structural and architectural elements, emphasizing the use of metal for durability and aesthetic appeal. The existing concrete foundation is a critical component, supporting the overall structure. The elevation does not include any load information or code references, focusing instead on the visual and material aspects of the building's exterior.",
+  "image_path": "trial\\good_screenshots\\S3.0 B.png",
+  "image_filename": "S3.0 B.png"
+}

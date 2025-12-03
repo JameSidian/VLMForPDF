@@ -1,0 +1,88 @@
+{
+  "region_label": "Building section of a proposed barn",
+  "region_type": "section",
+  "section_number": "S4.0",
+  "room_information": {
+    "room_type": "barn",
+    "room_name": "Proposed Barn",
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Steel",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Pre-engineered roof trusses",
+      "dimensions": null,
+      "material": "Steel",
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "Column",
+      "description": "Proposed column as per plan",
+      "dimensions": null,
+      "material": "Steel",
+      "quantity": null,
+      "location": "Vertical support"
+    },
+    {
+      "member_type": "Beam",
+      "description": "Proposed beam as per plan",
+      "dimensions": null,
+      "material": "Steel",
+      "quantity": null,
+      "location": "Horizontal support"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Truss uplift clips",
+      "description": "Truss uplift clips as per truss manufacturer drawings",
+      "hardware": [
+        "clips"
+      ],
+      "specifications": "Typical each end",
+      "load_transfer": "Transfers uplift loads from trusses"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Fascia, eavestrough, vented soffit"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Truss spacing",
+      "value": "4' OC",
+      "description": "Spacing of roof trusses"
+    },
+    {
+      "dimension_type": "Overhang",
+      "value": "2'-0\"",
+      "description": "Eave overhang"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Install X-bracing on all trusses, lateral bracing as per truss manufacturer engineer.",
+    "Continuous ridge venting per code, install as per manufacturer specifications."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing foundation to remain"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section labeled 'S4.0' illustrates a building section of a proposed barn. The primary material used is steel, evident in the structural members such as pre-engineered roof trusses, columns, and beams. The trusses are spaced at 4 feet on center, with a 2-foot eave overhang. Prefinished metal is used for fascia, eavestrough, and vented soffit. The drawing specifies the installation of X-bracing on all trusses and lateral bracing as per the truss manufacturer's engineer. Continuous ridge venting is required per code, installed according to manufacturer specifications. Truss uplift clips are used at each end to transfer uplift loads. The existing foundation is to remain, supporting the new structural elements. The section does not specify reinforcement details or load information, focusing instead on the structural layout and connection types. The barn's design emphasizes structural integrity and compliance with manufacturer and code specifications, ensuring stability and durability. The drawing provides a comprehensive view of the barn's structural framework, highlighting key elements and connections necessary for construction.",
+  "image_path": "trial\\good_screenshots\\S3.0 E.png",
+  "image_filename": "S3.0 E.png"
+}

@@ -1,0 +1,78 @@
+{
+  "region_label": "East elevation of a building structure",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Steel",
+  "structural_members": [
+    {
+      "member_type": "Column",
+      "description": "Vertical steel columns supporting the structure",
+      "dimensions": "Not specified",
+      "material": "Steel",
+      "quantity": "Multiple, evenly spaced",
+      "location": "Throughout the elevation"
+    },
+    {
+      "member_type": "Roof Purlins",
+      "description": "Horizontal members supporting the roof",
+      "dimensions": "Not specified",
+      "material": "Steel",
+      "quantity": "Multiple, evenly spaced",
+      "location": "Top of the structure"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Welded connection",
+      "description": "Connections between columns and roof purlins",
+      "hardware": [],
+      "specifications": "Not specified",
+      "load_transfer": "Transfers roof loads to columns"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Steel",
+      "specification": "Not specified",
+      "description": "Used for columns and roof purlins"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building width",
+      "value": "96'-0\"",
+      "description": "Total width of the structure"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Front metal panel siding",
+    "Pre-finished soffit and fascia"
+  ],
+  "details": [
+    {
+      "detail_type": "Wall construction",
+      "description": "Metal panel siding with structural steel framing"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [
+    {
+      "element_type": "Bracing",
+      "description": "Diagonal bracing for lateral stability"
+    }
+  ],
+  "summary": "The drawing represents the east elevation of a building structure primarily constructed with steel. The elevation shows multiple vertical steel columns that provide support to the structure, with roof purlins running horizontally to support the roof. The primary material used in this structure is steel, which is evident in the columns and roof purlins. The building width is specified as 96'-0\". The structure features front metal panel siding and pre-finished soffit and fascia, indicating a focus on durability and aesthetics. Connections between the columns and roof purlins are welded, ensuring a strong and stable load transfer from the roof to the columns. Diagonal bracing is visible, providing lateral stability to the structure. The wall construction detail includes metal panel siding with structural steel framing, highlighting the use of steel as the primary structural material. No specific reinforcement details, load information, or code references are provided in this elevation view. The drawing does not specify any room type or section number, as it is an elevation view. Overall, the structure is designed for stability and strength, utilizing steel as the main material for its structural components.",
+  "image_path": "trial\\good_screenshots\\S3.0 .png",
+  "image_filename": "S3.0 .png"
+}

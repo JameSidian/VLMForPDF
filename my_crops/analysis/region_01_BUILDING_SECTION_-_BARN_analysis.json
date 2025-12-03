@@ -1,0 +1,108 @@
+{
+  "region_label": "Building section of a barn",
+  "region_type": "section",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Roof trusses as per manufacturer's design",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "Beam",
+      "description": "Proposed beam as per plan",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Above column"
+    },
+    {
+      "member_type": "Column",
+      "description": "Proposed column as per plan",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Supporting beam"
+    },
+    {
+      "member_type": "Post Base",
+      "description": "Proposed post base as per schedule",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Base of column"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Truss uplift clips",
+      "description": "Truss uplift clips as per manufacturer's drawings",
+      "hardware": [
+        "clips"
+      ],
+      "specifications": "Typical for each truss",
+      "load_transfer": "Transfers uplift loads from trusses"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Metal fascia, eavestrough, and vented soffit"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Height",
+      "value": "13'-0\"",
+      "description": "Height to underside of truss"
+    },
+    {
+      "dimension_type": "Height",
+      "value": "8'-0\"",
+      "description": "Height of column"
+    },
+    {
+      "dimension_type": "Height",
+      "value": "5'-0\"",
+      "description": "Height to top of west foundation"
+    },
+    {
+      "dimension_type": "Height",
+      "value": "3'-0\"",
+      "description": "Height to top of east foundation"
+    },
+    {
+      "dimension_type": "Width",
+      "value": "2'-0\"",
+      "description": "Width of beam"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Install X-bracing on all trusses, lateral bracing as per truss manufacturer's engineer.",
+    "Continuous ridge venting per OBC. Install as per manufacturer's specifications.",
+    "Truss not as shown. Submit P.Eng. stamped shop drawings for review."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing foundation to remain"
+    }
+  ],
+  "load_information": [],
+  "code_references": [
+    "OBC (Ontario Building Code)"
+  ],
+  "other_elements": [
+    {
+      "element_type": "Bracing",
+      "description": "X-bracing and lateral bracing for trusses"
+    }
+  ],
+  "summary": "The section shows a proposed barn with roof trusses, beams, and columns. Trusses require X-bracing and lateral bracing as per manufacturer's specifications. Prefinished metal fascia and venting are specified. The existing foundation is to remain, with new post bases as per schedule. Truss uplift clips are required for each truss.",
+  "image_path": "my_crops\\region_01_BUILDING_SECTION_-_BARN.png",
+  "image_filename": "region_01_BUILDING_SECTION_-_BARN.png"
+}

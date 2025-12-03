@@ -1,0 +1,82 @@
+{
+  "region_label": "2x6 Bracing Connection Detail",
+  "region_type": "section",
+  "section_number": "S4.0",
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "2x6 Diagonal Brace",
+      "description": "Continuous brace ending at stud connection to plate",
+      "dimensions": "2x6",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Diagonal bracing in wall section"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed Connection",
+      "description": "3-1/2\" common spiral nails into each stud",
+      "hardware": [
+        "3-1/2\" nails"
+      ],
+      "specifications": "Minimum nail spacing of 1-1/4\"",
+      "load_transfer": "Transfers load from brace to studs"
+    },
+    {
+      "connection_type": "Wedge Anchor",
+      "description": "1/2\" dia x 6\" lg. wedge anchor at each brace location",
+      "hardware": [
+        "Wedge anchor"
+      ],
+      "specifications": "1/2\" diameter, 6\" length",
+      "load_transfer": "Secures brace to foundation"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "2x6",
+      "description": "Used for diagonal bracing"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Brace Angle",
+      "value": "45 degrees",
+      "description": "Installation angle for braces"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "2x6 brace is to be continuous and end at stud connection to plate.",
+    "Do not notch braces into studs.",
+    "Install braces at approximately 45 deg. angles.",
+    "Minimum nail spacing of 1-1/4\"."
+  ],
+  "details": [
+    {
+      "detail_type": "Bottom Connection",
+      "description": "2x6 brace connected to bottom plate with wedge anchor"
+    },
+    {
+      "detail_type": "Top Connection",
+      "description": "2x6 brace connected to top plate with nails"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "This section detail illustrates a 2x6 bracing connection, primarily using wood as the structural material. The drawing shows a diagonal brace installed at a 45-degree angle, connecting to both the top and bottom plates of a wall section. The brace is secured using 3-1/2\" common spiral nails into each stud, with a minimum nail spacing of 1-1/4\". At the bottom connection, a 1/2\" diameter by 6\" long wedge anchor is used at each brace location to secure the brace to the foundation. The notes emphasize that the brace should be continuous and end at the stud connection to the plate, and that braces should not be notched into studs. The detail provides a clear view of both the top and bottom connections, ensuring proper load transfer from the brace to the structural elements. This section is labeled as S4.0 and does not specify a particular room type, indicating it is a general structural detail rather than a room-specific one. The drawing provides essential information for the installation and connection of diagonal bracing in wood-framed structures, ensuring stability and load distribution across the wall section.",
+  "image_path": "trial\\good_screenshots\\new\\image7.png",
+  "image_filename": "image7.png"
+}

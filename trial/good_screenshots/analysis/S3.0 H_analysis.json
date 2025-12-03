@@ -1,0 +1,87 @@
+{
+  "region_label": "6x6 Post Wall Bracing",
+  "region_type": "section",
+  "section_number": "S4.0",
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "6x6 Brace",
+      "description": "Continuous brace ending in stud connection to post",
+      "dimensions": "6x6",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Throughout the section"
+    },
+    {
+      "member_type": "Post",
+      "description": "Post per plan",
+      "dimensions": null,
+      "material": "Wood",
+      "quantity": null,
+      "location": "Throughout the section"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "4-3 1/2\" common spiral nails into strapping",
+      "hardware": [
+        "spiral nails"
+      ],
+      "specifications": "3 1/2\" common spiral nails",
+      "load_transfer": "Load transferred through nails into strapping"
+    },
+    {
+      "connection_type": "Threaded rod connection",
+      "description": "2-1/2\" dia threaded rod",
+      "hardware": [
+        "threaded rod"
+      ],
+      "specifications": "1/2\" dia",
+      "load_transfer": "Load transferred through threaded rod"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": null,
+      "description": "Used for braces and posts"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Scale",
+      "value": "3/4\" = 1'-0\"",
+      "description": "Scale of the section drawing"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "6x6 brace is to be continuous and end in stud connection to post.",
+    "Do not notch braces into posts.",
+    "Install braces at approximately 45\u00b0 angles.",
+    "Minimum nail/bolt spacing of 1-1/4\".",
+    "Pre-drill all holes for bolts."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Foundations per other details (typical)"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section labeled 'S4.0' illustrates a 6x6 post wall bracing system primarily constructed from wood. The main structural members include 6x6 braces and posts, with the braces being continuous and ending in stud connections to the posts. The braces are installed at approximately 45-degree angles, ensuring stability and load transfer. Connections are made using 4-3 1/2\" common spiral nails into strapping and 2-1/2\" diameter threaded rods, which are crucial for load transfer. The drawing specifies that braces should not be notched into posts, and all holes for bolts must be pre-drilled to maintain structural integrity. The section is drawn to a scale of 3/4\" = 1'-0\". Foundation details are referenced to other typical details, indicating a standard approach to foundation construction. The primary material used is wood, which is specified for both the braces and posts. The drawing includes general notes emphasizing the importance of continuous bracing, proper installation angles, and specific spacing for nails and bolts. This section does not specify any room type, as it focuses on structural bracing details rather than interior spaces. Overall, the drawing provides a comprehensive view of the bracing system, highlighting critical construction and connection details necessary for ensuring the structural stability of the wall system.",
+  "image_path": "trial\\good_screenshots\\S3.0 H.png",
+  "image_filename": "S3.0 H.png"
+}

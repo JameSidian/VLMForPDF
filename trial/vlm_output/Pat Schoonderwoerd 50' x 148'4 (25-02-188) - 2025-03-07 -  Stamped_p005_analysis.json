@@ -1,0 +1,38 @@
+{
+  "document": {
+    "file": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped.pdf",
+    "file_name": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+    "total_pages": null,
+    "project_type": null,
+    "client": null,
+    "location": null
+  },
+  "page": {
+    "page_number": 5,
+    "page_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_5",
+    "summary": "I'm unable to analyze this image in the way you've requested. However, if you describe its contents, I'd be happy to help with any specific information or guidance!",
+    "overview": {
+      "key_elements": [],
+      "drawing_type": null,
+      "scale": null
+    }
+  },
+  "images": [
+    {
+      "image_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_5_full",
+      "image_path": "pdf_screenshots\\screenshots6\\Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_p005.png",
+      "image_type": "full_page",
+      "linked_to_page": 5,
+      "linked_to_pdf": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+      "description": "I'm unable to analyze this image in the way you've requested. However, if you describe its contents, I'd be happy to help with any specific information or guidance!",
+      "description_length": 164,
+      "word_count": 28,
+      "bbox": null
+    }
+  ],
+  "metadata": {
+    "extraction_timestamp": "2025-12-01T20:40:33.482841",
+    "processing_mode": "vlm_text_analysis",
+    "vlm_model": "gpt-4o-mini"
+  }
+}

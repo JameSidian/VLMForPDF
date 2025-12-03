@@ -1,0 +1,38 @@
+{
+  "document": {
+    "file": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped.pdf",
+    "file_name": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+    "total_pages": null,
+    "project_type": null,
+    "client": null,
+    "location": null
+  },
+  "page": {
+    "page_number": 4,
+    "page_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_4",
+    "summary": "Sure! Here’s a comprehensive analysis based on the provided drawing:\n\n### 1. DOCUMENT IDENTIFICATION:\n- **Type of Document:** The document appears to be architectural elevations for a building, specifically detailing the east, north, south, and west elevations of a structure.\n- **Title or Heading:** The title includes \"BUILDING ELEVATIONS.\"\n- **Project Number:** \"25-02-188.\"\n- **Drawing Number:** \"S3.0.\"\n- **Revision Number:** No revision number is noted but a date is indicated (March 07, 2019)....",
+    "overview": {
+      "key_elements": [],
+      "drawing_type": null,
+      "scale": null
+    }
+  },
+  "images": [
+    {
+      "image_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_4_full",
+      "image_path": "pdf_screenshots\\screenshots6\\Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_p004.png",
+      "image_type": "full_page",
+      "linked_to_page": 4,
+      "linked_to_pdf": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+      "description": "Sure! Here’s a comprehensive analysis based on the provided drawing:\n\n### 1. DOCUMENT IDENTIFICATION:\n- **Type of Document:** The document appears to be architectural elevations for a building, specifically detailing the east, north, south, and west elevations of a structure.\n- **Title or Heading:** The title includes \"BUILDING ELEVATIONS.\"\n- **Project Number:** \"25-02-188.\"\n- **Drawing Number:** \"S3.0.\"\n- **Revision Number:** No revision number is noted but a date is indicated (March 07, 2019).\n- **Company Name and Stamps:** The document is issued by \"WADDELL Engineering Ltd.\" and is signed/stamped, indicating official approval.\n\n### 2. ALL VISIBLE TEXT - Transcription:\n- **Headers/Titles:**\n  - \"EAST ELEVATION,\" \"NORTH ELEVATION,\" \"SOUTH ELEVATION,\" \"WEST ELEVATION.\"\n- **Dimensions and Measurements:**\n  - Various dimensions are noted, such as heights and widths (units appear to be in feet).\n- **Material Notes and Information:**\n  - \"PROPOSED METAL SIDING,\" \"PROPOSED CMU BRICK ENVI.\"\n- **Callouts:** Indications for grades and elevations (e.g., \"AT GRADE\").\n- **Reference Numbers:** Structurally marked with notations like \"G\" along the elevations.\n  \n### 3. TECHNICAL CONTENT:\n- **Materials:** Mention of \"metal siding\" and \"CMU brick.\"\n- **Load Values/Design Criteria:** No specific load values listed in visible text; mostly elevation aesthetics.\n- **Code References:** Not explicitly mentioned.\n\n### 4. STRUCTURAL ELEMENTS AND MEMBERS:\n- **Member Types:** The document primarily depicts structural elevations, likely for a barn structure as per the title.\n- **Locations of Members:** Visible in each elevation angle - specific member sizes not detailed.\n  \n### 5. CONNECTIONS AND JOINTS:\n- No direct indications of connections or fasteners visible in the text.\n\n### 6. GRAPHICAL ELEMENTS:\n- **Depiction:** The drawing depicts all four elevations (east, north, south, west) of the building.\n- **Scale:** Noted in lower corner but unclear from the visual.\n- **Symbols and Patterns:** Standard architectural symbols used for beams, CMU, and metal siding.\n- **Hatching Patterns/Line Types:** Solid lines represent walls; dashed lines may indicate cuts or hidden elements.\n\n### 7. TECHNICAL SPECIFICATIONS:\n- **Load Values:** Not provided; the focus is on building elevation.\n- **Material Specifications:** Metal siding and CMU clarified but not in-depth.\n  \n### 8. CONTEXT FOR SEARCH:\n- **Engineering Topic:** This document relates to architectural design, specifically focused on building elevations.\n- **Search Keywords:** \"building elevation drawings,\" \"architectural design,\" \"metal siding installations,\" \"CMU specifications.\"\n\nThis thorough analysis provides all necessary details for understanding and searching related information regarding building elevations for architectural designs.",
+      "description_length": 2811,
+      "word_count": 392,
+      "bbox": null
+    }
+  ],
+  "metadata": {
+    "extraction_timestamp": "2025-12-01T20:40:41.150191",
+    "processing_mode": "vlm_text_analysis",
+    "vlm_model": "gpt-4o-mini"
+  }
+}

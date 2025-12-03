@@ -1,0 +1,58 @@
+{
+  "region_label": "Foundation Plan",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Concrete",
+  "structural_members": [
+    {
+      "member_type": "Concrete Wall",
+      "description": "Existing 8-inch concrete wall",
+      "dimensions": "8 inches thick",
+      "material": "Concrete",
+      "quantity": null,
+      "location": "Perimeter of foundation"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Concrete",
+      "specification": null,
+      "description": "Used for existing foundation walls"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Foundation dimensions",
+      "value": "145'-4\" x 83'-0\"",
+      "description": "Overall dimensions of the foundation"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "EXTERIOR DIMENSIONS TAKEN TO OUTSIDE FACE OF FOUNDATION / INSIDE FACE OF EXTERIOR CLADDING (U.N.O.)",
+    "2x6 STUD WALLS - OUTSIDE OF STRAPPING IN LINE WITH OUTSIDE FACE OF FOUNDATION WALL BELOW.",
+    "2x8 STUD WALLS - OUTSIDE OF STUDS IN LINE WITH OUTSIDE FACE OF FOUNDATION WALL BELOW.",
+    "CONTRACTOR SHALL REVIEW & CONFIRM ABOVE AND ENSURE DIMENSIONS COORDINATE W/ TRUSS SUPPLIER.",
+    "SOLID HATCH DENOTES DOOR LOCATIONS. COORDINATE W/ FLOOR PLANS. DROP TOP OF FOUNDATION WALL 6\" BELOW FINISHED FLOOR AND OVER POUR SLAB. CONTINUE WALL REINFORCING BELOW DROP. (TYP. U.N.O.)",
+    "FTG. DENOTES LOCATION OF STRIP FOOTING. TOP OF FOOTING ELEVATIONS GIVEN ARE MINIMUM DEPTHS. CONTRACTOR TO ENSURE THAT FOOTINGS BEAR ON SOIL APPROVED BY QUALIFIED SOILS INSPECTOR.",
+    "ALL STRIP FOOTINGS TO BE 24\" x 8\" OR 24\" x 12\" (MIN CONTINUOUS U.N.O.)",
+    "ALL FOOTINGS TO BE CENTERED ON COLUMNS / WALLS ABOVE (U.N.O.)"
+  ],
+  "details": [],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing is a foundation plan showing the layout and dimensions of an existing foundation. The primary material used is concrete, specifically for the 8-inch thick existing concrete walls that form the perimeter of the foundation. The overall dimensions of the foundation are 145 feet 4 inches by 83 feet 0 inches. The plan includes several notes regarding construction practices and requirements. Exterior dimensions are taken to the outside face of the foundation or inside face of exterior cladding unless noted otherwise. For 2x6 and 2x8 stud walls, the alignment is specified in relation to the foundation wall below. Contractors are instructed to coordinate dimensions with the truss supplier and ensure door locations are coordinated with floor plans. The top of the foundation wall is to be dropped 6 inches below the finished floor at door locations, with wall reinforcing continued below the drop. Strip footings are to be 24 inches by 8 inches or 24 inches by 12 inches minimum, and all footings must be centered on columns or walls above unless otherwise noted. The plan does not include specific reinforcement details or load information, and no section or elevation callouts are visible.",
+  "image_path": "trial\\good_screenshots\\new\\image.png",
+  "image_filename": "image.png"
+}

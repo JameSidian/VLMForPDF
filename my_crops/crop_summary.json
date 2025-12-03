@@ -1,0 +1,153 @@
+{
+  "source_pdf": "trial\\pdf docs\\Page 5.pdf",
+  "page_number": 0,
+  "total_regions": 6,
+  "successful_crops": 6,
+  "crop_dpi": 200,
+  "crops": [
+    {
+      "region_index": 1,
+      "label": "BUILDING SECTION - BARN",
+      "type": "section",
+      "output_path": "my_crops\\region_01_BUILDING_SECTION_-_BARN.png",
+      "bbox_image": [
+        81,
+        61,
+        3876,
+        918
+      ],
+      "bbox_pdf": [
+        34.305882352941175,
+        25.83529411764706,
+        1641.6,
+        388.8
+      ],
+      "crop_dimensions": [
+        4561,
+        1081
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.4482736587524414
+    },
+    {
+      "region_index": 2,
+      "label": "TOP CONNECTION",
+      "type": "detail",
+      "output_path": "my_crops\\region_02_TOP_CONNECTION.png",
+      "bbox_image": [
+        2733,
+        826,
+        1224,
+        612
+      ],
+      "bbox_pdf": [
+        1157.5058823529412,
+        349.83529411764704,
+        518.4,
+        259.2
+      ],
+      "crop_dimensions": [
+        1441,
+        721
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.08452415466308594
+    },
+    {
+      "region_index": 3,
+      "label": "BOTTOM CONNECTION",
+      "type": "detail",
+      "output_path": "my_crops\\region_03_BOTTOM_CONNECTION.png",
+      "bbox_image": [
+        1672,
+        826,
+        1224,
+        612
+      ],
+      "bbox_pdf": [
+        708.1411764705882,
+        349.83529411764704,
+        518.4,
+        259.2
+      ],
+      "crop_dimensions": [
+        1441,
+        721
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.08429622650146484
+    },
+    {
+      "region_index": 4,
+      "label": "BUILDING SECTION C-C",
+      "type": "section",
+      "output_path": "my_crops\\region_04_BUILDING_SECTION_C-C.png",
+      "bbox_image": [
+        2203,
+        1468,
+        1795,
+        612
+      ],
+      "bbox_pdf": [
+        933.035294117647,
+        621.7411764705882,
+        760.2352941176471,
+        259.2
+      ],
+      "crop_dimensions": [
+        2113,
+        721
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.09888935089111328
+    },
+    {
+      "region_index": 5,
+      "label": "ROOF TRUSS BRACING",
+      "type": "section",
+      "output_path": "my_crops\\region_05_ROOF_TRUSS_BRACING.png",
+      "bbox_image": [
+        81,
+        1621,
+        3753,
+        1071
+      ],
+      "bbox_pdf": [
+        34.305882352941175,
+        686.5411764705882,
+        1589.5058823529412,
+        453.59999999999997
+      ],
+      "crop_dimensions": [
+        4416,
+        1261
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.5792369842529297
+    },
+    {
+      "region_index": 6,
+      "label": "TITLE BLOCK",
+      "type": "title_block",
+      "output_path": "my_crops\\region_06_TITLE_BLOCK.png",
+      "bbox_image": [
+        3590,
+        2142,
+        408,
+        765
+      ],
+      "bbox_pdf": [
+        1520.4705882352941,
+        907.1999999999999,
+        172.8,
+        324.0
+      ],
+      "crop_dimensions": [
+        481,
+        900
+      ],
+      "crop_dpi": 200,
+      "file_size_mb": 0.06016826629638672
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import os, re, json, base64, argparse
 from pathlib import Path
 from dataclasses import dataclass
 from typing import List, Dict, Any, Optional
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import numpy as np
 import cv2
@@ -225,8 +226,27 @@ def maybe_disable_pil_bomb_check(cfg: Dict[str, Any]):
     if bool(cfg.get("disable_pil_bomb_check", False)):
         Image.MAX_IMAGE_PIXELS = None
 
-def pdf_to_images(pdf_path: str, work_dir: str, dpi: int = 300) -> List[str]:
-    pages = convert_from_path(pdf_path, dpi=dpi)
+def pdf_to_images(pdf_path: str, work_dir: str, dpi: int = 300, cfg: Optional[Dict[str, Any]] = None) -> List[str]:
+    """
+    Convert PDF pages to images.
+    Uses poppler_path from config if available.
+    """
+    poppler_path = cfg.get("poppler_path") if cfg else None
+    
+    if poppler_path:
+        # Check if path exists
+        if not os.path.exists(poppler_path):
+            raise FileNotFoundError(
+                f"Poppler path not found: {poppler_path}\n"
+                f"Please install Poppler from: https://github.com/oschwartz10612/poppler-windows/releases\n"
+                f"Then update 'poppler_path' in your config file to point to the 'bin' folder.\n"
+                f"Example: poppler_path: \"C:\\path\\to\\poppler\\Library\\bin\""
+            )
+        print(f"  Using Poppler path: {poppler_path}")
+        pages = convert_from_path(pdf_path, dpi=dpi, poppler_path=poppler_path)
+    else:
+        print("  Warning: No poppler_path specified in config. Trying system PATH...")
+        pages = convert_from_path(pdf_path, dpi=dpi)
     image_paths = []
     for i, img in enumerate(pages):
         out = Path(work_dir) / f"{Path(pdf_path).stem}_p{i+1:03d}.png"
@@ -380,9 +400,51 @@ def detect_leaders(text: str) -> List[str]:
 # =============================
 # Text Extraction Path (Direct PDF processing)
 # =============================
+def _process_single_page_text(page_data: Dict[str, Any]) -> Dict[str, Any]:
+    """Helper function to process a single page with text-based VLM call."""
+    page_num = page_data['page_num']
+    full_text = page_data['full_text']
+    vector_elements = page_data.get('vector_elements')
+    pdf_path = page_data['pdf_path']
+    cfg = page_data['cfg']
+    schema = page_data['schema']
+    
+    try:
+        print(f"  Processing page {page_num + 1} (text extraction)...")
+        
+        # Create PageBundle for text processing
+        page_bundle = PageBundle(
+            page_no=page_num + 1,
+            sheet_hint=None,
+            ocr_text=full_text,
+            leaders=detect_leaders(full_text),
+            dimensions=detect_dimensions(full_text),
+            tables=_extract_tables_from_text(full_text),
+            element_tag=f"page_{page_num+1}_direct_text"
+        )
+        
+        # Call LLM with text-based processing
+        data = call_llm_text(schema, [page_bundle], cfg.get('text_model', 'gpt-5'), cfg)
+        
+        # Enhance with vector data if available
+        if vector_elements:
+            data.setdefault('primitives', {}).update(vector_elements)
+        
+        # Save JSON
+        out_path = Path(cfg['output_dir']) / f"{Path(pdf_path).stem}_page_{page_num + 1}.json"
+        with open(out_path, "w") as f:
+            json.dump(data, f, indent=2)
+        print(f"    Saved: {out_path}")
+        
+        return {"success": True, "page_num": page_num, "out_path": str(out_path)}
+    except Exception as e:
+        print(f"    Error processing page {page_num + 1}: {e}")
+        return {"success": False, "page_num": page_num, "error": str(e)}
+
+
 def process_pdf_text_path(pdf_path: str, cfg: Dict[str, Any], schema: Dict[str, Any], 
                          selected_pages: Optional[set] = None) -> List[str]:
-    """Process PDF using direct text extraction (for high-quality PDFs)."""
+    """Process PDF using direct text extraction with parallelized VLM calls."""
     
     libs = _try_pdf_libs()
     if not libs["fitz"]:
@@ -392,52 +454,49 @@ def process_pdf_text_path(pdf_path: str, cfg: Dict[str, Any], schema: Dict[str, 
     work_bucket.mkdir(parents=True, exist_ok=True)
     
     output_files = []
+    max_workers = int(cfg.get('max_vlm_workers', 5))
     
     try:
         doc = libs["fitz"].open(pdf_path)
         
+        # Step 1: Prepare all pages (extract text, create bundles)
+        page_tasks = []
         for page_num in range(doc.page_count):
             if selected_pages and (page_num + 1) not in selected_pages:
                 continue
-                
-            print(f"  Processing page {page_num + 1}/{doc.page_count} (text extraction)...")
             
+            print(f"  Preparing page {page_num + 1}/{doc.page_count}...")
             page = doc.load_page(page_num)
             
-            # Extract structured text with coordinates  
-            # Note: text_dict and text_blocks available for future enhancements
-            
-            # Build comprehensive text content
+            # Extract text and vector data before parallelizing
             full_text = page.get_text()
-            
-            # Create PageBundle for text processing
-            page_bundle = PageBundle(
-                page_no=page_num + 1,
-                sheet_hint=None,
-                ocr_text=full_text,
-                leaders=detect_leaders(full_text),
-                dimensions=detect_dimensions(full_text),
-                tables=_extract_tables_from_text(full_text),
-                element_tag=f"page_{page_num+1}_direct_text"
-            )
-            
-            # Call LLM with text-based processing
-            data = call_llm_text(schema, [page_bundle], cfg.get('text_model', 'gpt-5'), cfg)
-            
-            # Enhance with vector data if available
+            vector_elements = None
             try:
                 vector_elements = _extract_vector_elements(page)
-                if vector_elements:
-                    data.setdefault('primitives', {}).update(vector_elements)
             except Exception as e:
-                print(f"    Warning: Vector extraction failed: {e}")
+                print(f"    Warning: Vector extraction failed for page {page_num + 1}: {e}")
             
-            # Save JSON
-            out_path = Path(cfg['output_dir']) / f"{Path(pdf_path).stem}_page_{page_num + 1}.json"
-            with open(out_path, "w") as f:
-                json.dump(data, f, indent=2)
-            print(f"    Saved: {out_path}")
-            output_files.append(str(out_path))
+            # Store task data for parallel processing
+            page_tasks.append({
+                'page_num': page_num,
+                'full_text': full_text,
+                'vector_elements': vector_elements,
+                'pdf_path': pdf_path,
+                'cfg': cfg,
+                'schema': schema
+            })
+        
+        # Step 2: Parallelize VLM calls
+        print(f"  Processing {len(page_tasks)} pages with {max_workers} parallel workers...")
+        with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            futures = {executor.submit(_process_single_page_text, task): task for task in page_tasks}
+            
+            for future in as_completed(futures):
+                result = future.result()
+                if result.get("success"):
+                    output_files.append(result.get("out_path"))
+                else:
+                    print(f"  Warning: Page {result.get('page_num') + 1} failed: {result.get('error')}")
         
         doc.close()
         
@@ -786,23 +845,76 @@ def process_pdf(pdf_path: str, cfg: Dict[str, Any], schema: Dict[str, Any], sele
     process_pdf_vision_path(pdf_path, cfg, schema, selected_pages)
 
 
+def _process_single_page_vision(page_data: Dict[str, Any]) -> Dict[str, Any]:
+    """Helper function to process a single page with VLM call."""
+    page_idx = page_data['page_idx']
+    page_img = page_data['page_img']
+    element_images = page_data['element_images']
+    pdf_path = page_data['pdf_path']
+    cfg = page_data['cfg']
+    schema = page_data['schema']
+    vision_mode = page_data['vision_mode']
+    backend = page_data['backend']
+    
+    try:
+        print(f"  Processing page {page_idx} (vision/OCR)...")
+        
+        # ----- OCR or Vision call -----
+        if not vision_mode:
+            page_bundles: List[PageBundle] = []
+            for i, img_path in enumerate(element_images, start=1):
+                if backend == 'tesseract':
+                    text = ocr_image_tesseract(img_path, cfg.get('tesseract_lang', 'eng'), psm=6)
+                elif backend == 'paddleocr':
+                    text = ocr_image_paddle(img_path)
+                else:
+                    raise ValueError(f"Unknown ocr_backend: {backend}")
+                page_bundles.append(PageBundle(
+                    page_no=i,
+                    sheet_hint=None,
+                    ocr_text=text,
+                    leaders=detect_leaders(text),
+                    dimensions=detect_dimensions(text),
+                    tables=[],
+                    element_tag=Path(img_path).stem,
+                    image_path=img_path
+                ))
+            data = call_llm_text(schema, page_bundles, cfg.get('text_model', 'gpt-5'), cfg)
+        else:
+            data = call_llm_vision(schema, element_images, cfg.get('vision_model', 'gpt-5'), cfg)
+
+        # ----- save JSON per page -----
+        out_path = Path(cfg['output_dir']) / f"{Path(pdf_path).stem}_page_{page_idx}.json"
+        with open(out_path, "w") as f:
+            json.dump(data, f, indent=2)
+        print(f"    Saved: {out_path}")
+        
+        return {"success": True, "page_idx": page_idx, "out_path": str(out_path)}
+    except Exception as e:
+        print(f"    Error processing page {page_idx}: {e}")
+        return {"success": False, "page_idx": page_idx, "error": str(e)}
+
+
 def process_pdf_vision_path(pdf_path: str, cfg: Dict[str, Any], schema: Dict[str, Any], selected_pages: Optional[set] = None):
-    """Process PDF using vision/OCR path (original implementation)."""
+    """Process PDF using vision/OCR path with parallelized VLM calls."""
     work_bucket = Path(cfg['work_dir']) / Path(pdf_path).stem
     work_bucket.mkdir(parents=True, exist_ok=True)
 
     page_dpi = int(cfg.get("dpi_page", 300))
-    images = pdf_to_images(pdf_path, str(work_bucket), dpi=page_dpi)
+    images = pdf_to_images(pdf_path, str(work_bucket), dpi=page_dpi, cfg=cfg)
 
     split_mode = cfg.get("split_mode", "whitespace")
     backend = cfg.get('ocr_backend', 'tesseract')
     vision_mode = bool(cfg.get('vision_mode', False))
+    max_workers = int(cfg.get('max_vlm_workers', 5))
 
+    # Step 1: Prepare all pages (image processing, cropping, OCR prep)
+    page_tasks = []
     for page_idx, page_img in enumerate(images, start=1):
         if selected_pages and page_idx not in selected_pages:
             continue
 
-        print(f"  Processing page {page_idx}/{len(images)} (vision/OCR)...")
+        print(f"  Preparing page {page_idx}/{len(images)}...")
 
         # ----- segment crops for this page -----
         if split_mode == "whitespace":
@@ -836,35 +948,27 @@ def process_pdf_vision_path(pdf_path: str, cfg: Dict[str, Any], schema: Dict[str
                 upscaled.append(str(out))
             element_images = upscaled
 
-        # ----- OCR or Vision call -----
-        if not vision_mode:
-            page_bundles: List[PageBundle] = []
-            for i, img_path in enumerate(element_images, start=1):
-                if backend == 'tesseract':
-                    text = ocr_image_tesseract(img_path, cfg.get('tesseract_lang', 'eng'), psm=6)
-                elif backend == 'paddleocr':
-                    text = ocr_image_paddle(img_path)
-                else:
-                    raise ValueError(f"Unknown ocr_backend: {backend}")
-                page_bundles.append(PageBundle(
-                    page_no=i,
-                    sheet_hint=None,
-                    ocr_text=text,
-                    leaders=detect_leaders(text),
-                    dimensions=detect_dimensions(text),
-                    tables=[],
-                    element_tag=Path(img_path).stem,
-                    image_path=img_path
-                ))
-            data = call_llm_text(schema, page_bundles, cfg.get('text_model', 'gpt-5'), cfg)
-        else:
-            data = call_llm_vision(schema, element_images, cfg.get('vision_model', 'gpt-5'), cfg)
+        # Store task data for parallel processing
+        page_tasks.append({
+            'page_idx': page_idx,
+            'page_img': page_img,
+            'element_images': element_images,
+            'pdf_path': pdf_path,
+            'cfg': cfg,
+            'schema': schema,
+            'vision_mode': vision_mode,
+            'backend': backend
+        })
 
-        # ----- save JSON per page -----
-        out_path = Path(cfg['output_dir']) / f"{Path(pdf_path).stem}_page_{page_idx}.json"
-        with open(out_path, "w") as f:
-            json.dump(data, f, indent=2)
-        print(f"    Saved: {out_path}")
+    # Step 2: Parallelize VLM calls
+    print(f"  Processing {len(page_tasks)} pages with {max_workers} parallel workers...")
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        futures = {executor.submit(_process_single_page_vision, task): task for task in page_tasks}
+        
+        for future in as_completed(futures):
+            result = future.result()
+            if not result.get("success"):
+                print(f"  Warning: Page {result.get('page_idx')} failed: {result.get('error')}")
 
 
 def main(cfg: Dict[str, Any], selected_pages: Optional[set] = None, pdf_override: Optional[str] = None):

@@ -1,0 +1,62 @@
+{
+  "region_label": "West elevation of a building structure",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefabricated metal",
+  "structural_members": [
+    {
+      "member_type": "Diagonal brace",
+      "description": "2x flat diagonal brace",
+      "dimensions": null,
+      "material": "Metal",
+      "quantity": null,
+      "location": "As per detail"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefabricated",
+      "description": "Used for roofing and fascia"
+    },
+    {
+      "material_type": "Concrete",
+      "specification": "Existing",
+      "description": "Used for foundation"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Elevation height",
+      "value": "18' - 1\"",
+      "description": "Overall height of the elevation"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefabricated metal fascia and roofing as per owner",
+    "Existing concrete foundation"
+  ],
+  "details": [
+    {
+      "detail_type": "Curtain wall",
+      "description": "Proposed curtain wall"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing represents the west elevation of a building structure, primarily utilizing prefabricated metal materials for the roofing and fascia. The elevation is supported by an existing concrete foundation, indicating a stable base for the structure. The overall height of the elevation is 18 feet and 1 inch. Structural members include 2x flat diagonal braces made of metal, which are positioned as per detailed specifications. The proposed curtain wall is a notable feature of this elevation, suggesting an architectural design element. The prefabricated metal roofing and fascia are specified to be installed as per the owner's requirements, ensuring customization and adherence to specific design preferences. The existing concrete foundation provides a robust support system, essential for the stability and durability of the structure. No specific connection types or reinforcement details are visible in this elevation view. The drawing does not specify any room type or section number, as it focuses on the exterior elevation. General notes emphasize the use of prefabricated metal and the existing foundation, highlighting the integration of new and existing structural elements. Overall, the elevation combines modern prefabricated materials with traditional concrete foundations, creating a balanced and functional design.",
+  "image_path": "trial\\good_screenshots\\S3.0 D.png",
+  "image_filename": "S3.0 D.png"
+}

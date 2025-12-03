@@ -1,0 +1,431 @@
+{
+  "project_key": "25-02-188",
+  "ifc_file": "Pat Schoonderwoerd 50' x 148'4 (25-02-188).ifc",
+  "extraction_date": "2025-12-01T15:57:39.372294",
+  "nodes": [
+    {
+      "id": "building_1",
+      "node_type": "Building",
+      "name": "25-02-188 Central Building",
+      "description": "Main building structure",
+      "properties": {
+        "dimensions": {
+          "length": 45.84700000000012,
+          "width": 16.065500000000053,
+          "height": 8.15975000000008
+        },
+        "bounding_box": {
+          "min": [
+            -12.375678736666892,
+            -8.899196825291178,
+            -1.2192
+          ],
+          "max": [
+            33.47132126333323,
+            7.166303174708876,
+            6.94055000000008
+          ],
+          "size": [
+            45.84700000000012,
+            16.065500000000053,
+            8.15975000000008
+          ]
+        },
+        "centroid": [
+          10.54782126333317,
+          -0.8664468252911508,
+          2.86067500000004
+        ],
+        "element_counts": {
+          "IfcColumn": 36,
+          "IfcWall": 8,
+          "IfcSlab": 3,
+          "IfcBeam": 0,
+          "IfcFooting": 4,
+          "IfcMember": 0,
+          "IfcPlate": 0
+        },
+        "ifc_global_id": "3byhfCHqX0Sw0rBoQ_S8K_",
+        "number_of_storeys": 4
+      }
+    },
+    {
+      "id": "macro_info_1",
+      "node_type": "MacroProjectInfo",
+      "name": "Project Information",
+      "description": "High-level project metadata",
+      "properties": {
+        "project_key": "25-02-188",
+        "number_of_stories": 4,
+        "dimensions": {
+          "length": 45.84700000000012,
+          "width": 16.065500000000053,
+          "height": 8.15975000000008
+        },
+        "lateral_resistance_system": "To be determined from elements",
+        "project_type": "To be determined",
+        "location": "Default"
+      }
+    },
+    {
+      "id": "gravity_system_1",
+      "node_type": "System",
+      "name": "Gravity System",
+      "description": "Vertical and horizontal load-bearing system",
+      "properties": {
+        "system_type": "Gravity",
+        "components": [
+          "Columns",
+          "Slabs",
+          "Footings"
+        ],
+        "element_counts": {
+          "IfcColumn": 36,
+          "IfcBeam": 0,
+          "IfcSlab": 3,
+          "IfcFooting": 4
+        }
+      }
+    },
+    {
+      "id": "lateral_system_1",
+      "node_type": "System",
+      "name": "Lateral System",
+      "description": "Wind and seismic resistance system",
+      "properties": {
+        "system_type": "Lateral",
+        "components": [
+          "Walls",
+          "Diaphragms",
+          "ShearWalls",
+          "Diaphragm"
+        ],
+        "element_counts": {
+          "IfcWall": 8,
+          "IfcMember": 0
+        }
+      }
+    },
+    {
+      "id": "element_columns",
+      "node_type": "Element",
+      "name": "Columns",
+      "description": "Columns from IFC model",
+      "properties": {
+        "count": 36,
+        "ifc_type": "IfcColumn",
+        "examples": [
+          "Timber-Column:6x8 (P.T.) SPF. #2 OR BETTER:919203",
+          "Timber-Column:6x8 (P.T.) SPF. #2 OR BETTER:919519",
+          "Timber-Column:6x8 (P.T.) SPF. #2 OR BETTER:919527",
+          "Timber-Column:6x8 (P.T.) SPF. #2 OR BETTER:919535",
+          "Timber-Column:6x8 (P.T.) SPF. #2 OR BETTER:919543"
+        ]
+      }
+    },
+    {
+      "id": "element_slabs",
+      "node_type": "Element",
+      "name": "Slabs",
+      "description": "Slabs from IFC model",
+      "properties": {
+        "count": 3,
+        "ifc_type": "IfcSlab",
+        "examples": [
+          "Floor:5\" Concrete Floor Slab on Grade (No Insul):811752",
+          "Floor:Grass:916954",
+          "Basic Roof:Wood Truss Roof w/ Steel (Barn/Shed):917583"
+        ]
+      }
+    },
+    {
+      "id": "element_footing",
+      "node_type": "Element",
+      "name": "Footings",
+      "description": "Footings from IFC model",
+      "properties": {
+        "count": 4,
+        "ifc_type": "IfcFooting",
+        "examples": [
+          "Wall Foundation:Strip Footing 24\" x 8\":811945",
+          "Wall Foundation:Strip Footing 24\" x 8\":811947",
+          "Wall Foundation:Strip Footing 24\" x 8\":811949",
+          "Wall Foundation:Strip Footing 24\" x 8\":811951"
+        ]
+      }
+    },
+    {
+      "id": "element_walls",
+      "node_type": "Element",
+      "name": "Walls",
+      "description": "Walls from IFC model",
+      "properties": {
+        "count": 8,
+        "ifc_type": "IfcWall",
+        "examples": [
+          "Basic Wall:Foundation - 8\" Concrete:811563",
+          "Basic Wall:Foundation - 8\" Concrete:811564",
+          "Basic Wall:Foundation - 8\" Concrete:811565",
+          "Basic Wall:Foundation - 8\" Concrete:811566",
+          "Basic Wall:Exterior - Metal Cladding on Wood Stud (Barn/Shed) 2x6:811615"
+        ]
+      }
+    },
+    {
+      "id": "material_wood",
+      "node_type": "Material",
+      "name": "Wood",
+      "description": "Wood material detected from IFC elements",
+      "properties": {
+        "used_in": [
+          "Slab",
+          "Column",
+          "Wall"
+        ],
+        "examples": [
+          "TIMBER-COLUMN:6X8 (P.T.) SPF. #2 OR BETTER:919203",
+          "TIMBER-COLUMN:6X8 (P.T.) SPF. #2 OR BETTER:919519",
+          "TIMBER-COLUMN:6X8 (P.T.) SPF. #2 OR BETTER:919527",
+          "TIMBER-COLUMN:6X8 (P.T.) SPF. #2 OR BETTER:919535",
+          "TIMBER-COLUMN:6X8 (P.T.) SPF. #2 OR BETTER:919543"
+        ]
+      }
+    },
+    {
+      "id": "material_concrete",
+      "node_type": "Material",
+      "name": "Concrete",
+      "description": "Concrete material detected from IFC elements",
+      "properties": {
+        "used_in": [
+          "Slab",
+          "Wall"
+        ],
+        "examples": [
+          "BASIC WALL:FOUNDATION - 8\" CONCRETE:811563",
+          "BASIC WALL:FOUNDATION - 8\" CONCRETE:811564",
+          "BASIC WALL:FOUNDATION - 8\" CONCRETE:811565",
+          "BASIC WALL:FOUNDATION - 8\" CONCRETE:811566",
+          "FLOOR:5\" CONCRETE FLOOR SLAB ON GRADE (NO INSUL):811752"
+        ]
+      }
+    },
+    {
+      "id": "material_steel",
+      "node_type": "Material",
+      "name": "Steel",
+      "description": "Steel material detected from IFC elements",
+      "properties": {
+        "used_in": [
+          "Slab"
+        ],
+        "examples": [
+          "BASIC ROOF:WOOD TRUSS ROOF W/ STEEL (BARN/SHED):917583"
+        ]
+      }
+    },
+    {
+      "id": "shearwall_1",
+      "node_type": "LateralComponent",
+      "name": "ShearWalls",
+      "description": "Wood walls for lateral resistance",
+      "properties": {
+        "type": "Wood",
+        "examples": [
+          "Basic Wall:Foundation - 8\" Concrete:811563",
+          "Basic Wall:Foundation - 8\" Concrete:811564",
+          "Basic Wall:Foundation - 8\" Concrete:811565",
+          "Basic Wall:Foundation - 8\" Concrete:811566",
+          "Basic Wall:Exterior - Metal Cladding on Wood Stud (Barn/Shed) 2x6:811615"
+        ]
+      }
+    },
+    {
+      "id": "diaphragm_1",
+      "node_type": "LateralComponent",
+      "name": "Diaphragm",
+      "description": "Roof and floor diaphragms for lateral load distribution",
+      "properties": {
+        "types": [
+          "Slab"
+        ]
+      }
+    },
+    {
+      "id": "level_roof",
+      "node_type": "Level",
+      "name": "Roof",
+      "description": "Building level/storey",
+      "properties": {
+        "ifc_storey_name": "T/O FLOOR",
+        "globalId": "2JF4e6axWHqu3u0C1FZlmi"
+      }
+    },
+    {
+      "id": "level_2",
+      "node_type": "Level",
+      "name": "U/S TRUSS",
+      "description": "Building level/storey",
+      "properties": {
+        "ifc_storey_name": "U/S TRUSS",
+        "globalId": "2laoKHYff5Xetq72Yi78nQ"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "building_1",
+      "target": "macro_info_1",
+      "relation": "has_macro_info"
+    },
+    {
+      "source": "building_1",
+      "target": "gravity_system_1",
+      "relation": "has_system"
+    },
+    {
+      "source": "building_1",
+      "target": "lateral_system_1",
+      "relation": "has_system"
+    },
+    {
+      "source": "building_1",
+      "target": "element_columns",
+      "relation": "has_element"
+    },
+    {
+      "source": "gravity_system_1",
+      "target": "element_columns",
+      "relation": "uses_element"
+    },
+    {
+      "source": "building_1",
+      "target": "element_slabs",
+      "relation": "has_element"
+    },
+    {
+      "source": "gravity_system_1",
+      "target": "element_slabs",
+      "relation": "uses_element"
+    },
+    {
+      "source": "building_1",
+      "target": "element_footing",
+      "relation": "has_element"
+    },
+    {
+      "source": "gravity_system_1",
+      "target": "element_footing",
+      "relation": "uses_element"
+    },
+    {
+      "source": "building_1",
+      "target": "element_walls",
+      "relation": "has_element"
+    },
+    {
+      "source": "lateral_system_1",
+      "target": "element_walls",
+      "relation": "uses_element"
+    },
+    {
+      "source": "building_1",
+      "target": "material_wood",
+      "relation": "uses_material"
+    },
+    {
+      "source": "building_1",
+      "target": "material_concrete",
+      "relation": "uses_material"
+    },
+    {
+      "source": "building_1",
+      "target": "material_steel",
+      "relation": "uses_material"
+    },
+    {
+      "source": "element_columns",
+      "target": "material_wood",
+      "relation": "made_of"
+    },
+    {
+      "source": "element_walls",
+      "target": "material_wood",
+      "relation": "made_of"
+    },
+    {
+      "source": "element_walls",
+      "target": "material_concrete",
+      "relation": "made_of"
+    },
+    {
+      "source": "element_slabs",
+      "target": "material_steel",
+      "relation": "made_of"
+    },
+    {
+      "source": "element_slabs",
+      "target": "material_wood",
+      "relation": "made_of"
+    },
+    {
+      "source": "element_slabs",
+      "target": "material_concrete",
+      "relation": "made_of"
+    },
+    {
+      "source": "lateral_system_1",
+      "target": "shearwall_1",
+      "relation": "has_component"
+    },
+    {
+      "source": "shearwall_1",
+      "target": "material_wood",
+      "relation": "made_of"
+    },
+    {
+      "source": "lateral_system_1",
+      "target": "diaphragm_1",
+      "relation": "has_component"
+    },
+    {
+      "source": "building_1",
+      "target": "level_roof",
+      "relation": "has_level"
+    },
+    {
+      "source": "building_1",
+      "target": "level_2",
+      "relation": "has_level"
+    }
+  ],
+  "summary": {
+    "total_nodes": 15,
+    "total_edges": 25,
+    "systems": 2,
+    "materials": 3,
+    "elements": 4,
+    "levels": 2,
+    "space_types": 0,
+    "lateral_components": 2
+  },
+  "extraction_notes": {
+    "sources": [
+      "IFC entity queries using MCP tool (get_entities)",
+      "IFC entity properties using MCP tool (get_entity_properties)",
+      "Building geometry using MCP tool (get_building_geometry)",
+      "Spatial structure using MCP tool (get_entities_in_spatial)"
+    ],
+    "inferred": [
+      "Material assignments based on element names and properties from MCP tools",
+      "Lateral component classification based on element types and names",
+      "System classification from actual element presence",
+      "Level and space types from IFC entity names"
+    ],
+    "needs_verification": [
+      "Connection types (may require additional analysis or PDF documentation)",
+      "Complete material specifications (some may need property set queries)",
+      "Moment frames (typically documented in PDFs, not always explicit in IFC)"
+    ]
+  }
+}

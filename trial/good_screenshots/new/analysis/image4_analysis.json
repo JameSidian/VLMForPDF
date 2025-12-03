@@ -1,0 +1,89 @@
+{
+  "region_label": "East elevation of a building structure",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Truss supporting the roof structure",
+      "dimensions": "13'-7\" height",
+      "material": "Prefinished metal",
+      "quantity": null,
+      "location": "Top of the structure"
+    },
+    {
+      "member_type": "Diagonal Brace",
+      "description": "2x6 diagonal brace for lateral support",
+      "dimensions": null,
+      "material": "Wood",
+      "quantity": null,
+      "location": "E/W direction"
+    },
+    {
+      "member_type": "Curtain Wall",
+      "description": "Proposed curtain wall for exterior",
+      "dimensions": null,
+      "material": "Prefinished metal",
+      "quantity": null,
+      "location": "Exterior wall"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Used for roofing, fascia, and cladding"
+    },
+    {
+      "material_type": "Concrete",
+      "specification": "Existing foundation",
+      "description": "Supports the entire structure"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Height",
+      "value": "13'-9\"",
+      "description": "Overall height from grade to top of truss"
+    },
+    {
+      "dimension_type": "Foundation to Floor",
+      "value": "3'-0\"",
+      "description": "Distance from foundation to floor level"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough & vented soffit (per owner).",
+    "Prefinished metal roofing (per owner).",
+    "Prefinished metal cladding (per owner)."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing concrete foundation supporting the structure"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [
+    {
+      "element_type": "Bracing",
+      "description": "2x6 diagonal brace for lateral stability"
+    }
+  ],
+  "summary": "The east elevation of the building showcases a structure primarily utilizing prefinished metal for its roofing, fascia, and cladding, as specified by the owner. The structure is supported by an existing concrete foundation, which provides stability and load-bearing capacity. The elevation features a truss system at the top, measuring 13'-7\" in height, which supports the roof structure. Additionally, 2x6 diagonal braces are employed in the east-west direction to provide lateral support and stability. A proposed curtain wall, also made of prefinished metal, is part of the exterior design. The overall height from grade to the top of the truss is 13'-9\", with a 3'-0\" distance from the foundation to the floor level. General notes indicate the use of prefinished metal for various components, including the fascia, eavestrough, vented soffit, roofing, and cladding, all per the owner's specifications. The existing concrete foundation is a critical element, ensuring the structural integrity of the building. The elevation does not specify any particular room type or section number, focusing instead on the exterior structural elements and materials. The design emphasizes durability and aesthetic consistency with the use of prefinished metal, while the diagonal bracing ensures adequate lateral force resistance. Overall, the elevation provides a clear depiction of the structural components and materials used in the building's exterior design.",
+  "image_path": "trial\\good_screenshots\\new\\image4.png",
+  "image_filename": "image4.png"
+}

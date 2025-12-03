@@ -1,0 +1,66 @@
+{
+  "image_path": "trial\\test_output\\Page 4_page_001.png",
+  "regions": [
+    {
+      "label": "EAST ELEVATION",
+      "bbox": [
+        100,
+        60,
+        3100,
+        600
+      ],
+      "type": "elevation"
+    },
+    {
+      "label": "NORTH ELEVATION",
+      "bbox": [
+        1900,
+        680,
+        1400,
+        550
+      ],
+      "type": "elevation"
+    },
+    {
+      "label": "SOUTH ELEVATION",
+      "bbox": [
+        100,
+        1300,
+        1400,
+        550
+      ],
+      "type": "elevation"
+    },
+    {
+      "label": "WEST ELEVATION",
+      "bbox": [
+        100,
+        1860,
+        3100,
+        600
+      ],
+      "type": "elevation"
+    },
+    {
+      "label": "NOTES",
+      "bbox": [
+        2750,
+        680,
+        800,
+        550
+      ],
+      "type": "notes"
+    },
+    {
+      "label": "TITLE BLOCK",
+      "bbox": [
+        2850,
+        2220,
+        750,
+        480
+      ],
+      "type": "title_block"
+    }
+  ],
+  "total_regions": 6
+}

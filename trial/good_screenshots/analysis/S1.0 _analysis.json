@@ -1,0 +1,59 @@
+{
+  "region_label": "Foundation plan showing existing foundation details",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Concrete",
+  "structural_members": [
+    {
+      "member_type": "Concrete wall",
+      "description": "Existing 8\" concrete wall to remain",
+      "dimensions": "8\" thick",
+      "material": "Concrete",
+      "quantity": null,
+      "location": "Perimeter of foundation"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Concrete",
+      "specification": null,
+      "description": "Used for existing walls and foundation"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Foundation dimensions",
+      "value": "104'-4\" x 60'-4\"",
+      "description": "Overall dimensions of the foundation"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Exterior dimensions taken to outside face of foundation; inside face of exterior cladding (U.N.O.)",
+    "All walls: outside of studs in line with outside face of foundation wall below",
+    "All footings that require step to be verified by owner prior to construction",
+    "All footings to be centered on columns/walls above (U.N.O.)"
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing foundation to remain with specified dimensions and notes"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing is a foundation plan labeled 'S1.0', depicting the existing foundation layout. The primary material used is concrete, specifically for the existing 8-inch thick concrete walls that are to remain. The overall dimensions of the foundation are 104 feet 4 inches by 60 feet 4 inches. The plan includes several notes regarding construction practices, such as exterior dimensions being taken to the outside face of the foundation and the requirement for all footings to be centered on columns or walls above unless noted otherwise. There are no specific connection details or reinforcement information provided in this plan. The plan does not indicate any specific room type as it focuses solely on the foundation layout. The foundation plan notes emphasize the importance of verifying footing steps by the owner prior to construction and ensuring that all walls align with the outside face of the foundation wall below. The drawing does not include any section or elevation callouts, indicating that it is strictly a plan view of the foundation. Overall, the plan provides a clear depiction of the existing foundation's dimensions and construction notes, ensuring that the existing structure is maintained as specified.",
+  "image_path": "trial\\good_screenshots\\S1.0 .png",
+  "image_filename": "S1.0 .png"
+}

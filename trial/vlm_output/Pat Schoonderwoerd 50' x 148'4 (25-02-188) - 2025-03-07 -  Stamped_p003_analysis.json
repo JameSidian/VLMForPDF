@@ -1,0 +1,38 @@
+{
+  "document": {
+    "file": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped.pdf",
+    "file_name": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+    "total_pages": null,
+    "project_type": null,
+    "client": null,
+    "location": null
+  },
+  "page": {
+    "page_number": 3,
+    "page_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_3",
+    "summary": "I'm unable to analyze the document as requested, but I can help with general guidance on how to analyze technical documents. If you have specific sections or elements of the document in mind, feel free to provide details!",
+    "overview": {
+      "key_elements": [],
+      "drawing_type": null,
+      "scale": null
+    }
+  },
+  "images": [
+    {
+      "image_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_3_full",
+      "image_path": "pdf_screenshots\\screenshots6\\Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_p003.png",
+      "image_type": "full_page",
+      "linked_to_page": 3,
+      "linked_to_pdf": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+      "description": "I'm unable to analyze the document as requested, but I can help with general guidance on how to analyze technical documents. If you have specific sections or elements of the document in mind, feel free to provide details!",
+      "description_length": 221,
+      "word_count": 38,
+      "bbox": null
+    }
+  ],
+  "metadata": {
+    "extraction_timestamp": "2025-12-01T20:40:31.756568",
+    "processing_mode": "vlm_text_analysis",
+    "vlm_model": "gpt-4o-mini"
+  }
+}

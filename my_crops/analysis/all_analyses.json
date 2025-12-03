@@ -1,0 +1,470 @@
+{
+  "source": "my_crops\\crop_metadata.json",
+  "total_regions": 6,
+  "analyses": [
+    {
+      "image_path": "my_crops\\region_01_BUILDING_SECTION_-_BARN.png",
+      "label": "BUILDING SECTION - BARN",
+      "analysis_file": "my_crops\\analysis\\region_01_BUILDING_SECTION_-_BARN_analysis.json",
+      "analysis": {
+        "region_label": "Building section of a barn",
+        "region_type": "section",
+        "structural_members": [
+          {
+            "member_type": "Truss",
+            "description": "Roof trusses as per manufacturer's design",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "Beam",
+            "description": "Proposed beam as per plan",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Above column"
+          },
+          {
+            "member_type": "Column",
+            "description": "Proposed column as per plan",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Supporting beam"
+          },
+          {
+            "member_type": "Post Base",
+            "description": "Proposed post base as per schedule",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Base of column"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Truss uplift clips",
+            "description": "Truss uplift clips as per manufacturer's drawings",
+            "hardware": [
+              "clips"
+            ],
+            "specifications": "Typical for each truss",
+            "load_transfer": "Transfers uplift loads from trusses"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Metal",
+            "specification": "Prefinished",
+            "description": "Metal fascia, eavestrough, and vented soffit"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Height",
+            "value": "13'-0\"",
+            "description": "Height to underside of truss"
+          },
+          {
+            "dimension_type": "Height",
+            "value": "8'-0\"",
+            "description": "Height of column"
+          },
+          {
+            "dimension_type": "Height",
+            "value": "5'-0\"",
+            "description": "Height to top of west foundation"
+          },
+          {
+            "dimension_type": "Height",
+            "value": "3'-0\"",
+            "description": "Height to top of east foundation"
+          },
+          {
+            "dimension_type": "Width",
+            "value": "2'-0\"",
+            "description": "Width of beam"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Install X-bracing on all trusses, lateral bracing as per truss manufacturer's engineer.",
+          "Continuous ridge venting per OBC. Install as per manufacturer's specifications.",
+          "Truss not as shown. Submit P.Eng. stamped shop drawings for review."
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Existing foundation to remain"
+          }
+        ],
+        "load_information": [],
+        "code_references": [
+          "OBC (Ontario Building Code)"
+        ],
+        "other_elements": [
+          {
+            "element_type": "Bracing",
+            "description": "X-bracing and lateral bracing for trusses"
+          }
+        ],
+        "summary": "The section shows a proposed barn with roof trusses, beams, and columns. Trusses require X-bracing and lateral bracing as per manufacturer's specifications. Prefinished metal fascia and venting are specified. The existing foundation is to remain, with new post bases as per schedule. Truss uplift clips are required for each truss.",
+        "image_path": "my_crops\\region_01_BUILDING_SECTION_-_BARN.png",
+        "image_filename": "region_01_BUILDING_SECTION_-_BARN.png"
+      }
+    },
+    {
+      "image_path": "my_crops\\region_02_TOP_CONNECTION.png",
+      "label": "TOP CONNECTION",
+      "analysis_file": "my_crops\\analysis\\region_02_TOP_CONNECTION_analysis.json",
+      "analysis": {
+        "region_label": "Top connection detail showing diagonal bracing and blocking",
+        "region_type": "detail",
+        "structural_members": [
+          {
+            "member_type": "2x6 Diagonal Brace",
+            "description": "Continuous diagonal brace installed at approximately 45-degree angles",
+            "dimensions": "2x6",
+            "material": null,
+            "quantity": null,
+            "location": "Diagonal across wall section"
+          },
+          {
+            "member_type": "2-Ply Solid Blocking",
+            "description": "Blocking between studs",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Between studs"
+          },
+          {
+            "member_type": "3-Ply Solid Blocking",
+            "description": "Blocking between studs",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Between studs"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "Nails used for fastening braces and blocking",
+            "hardware": [
+              "3-1/2\" common spiral nails"
+            ],
+            "specifications": "(2) nails into each stud, (12) nails each brace, (6) nails through face, (3) nails through stud into each end of block",
+            "load_transfer": "Load transferred through nailed connections"
+          }
+        ],
+        "materials": [],
+        "dimensions": [],
+        "reinforcement": [],
+        "general_notes": [
+          "2x6 brace is to be continuous and end at stud connection to plate.",
+          "Do not notch braces into studs.",
+          "Install braces at approximately 45-degree angles.",
+          "Minimum nail spacing of 1-1/4\"."
+        ],
+        "details": [
+          {
+            "detail_type": "Top connection detail",
+            "description": "Detail showing the installation of diagonal braces and blocking with specified nailing patterns"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing detail shows a top connection with 2x6 diagonal braces installed at approximately 45-degree angles. The braces are continuous and end at the stud connection to the plate. Blocking is provided between studs with specified nailing patterns for both braces and blocking. General notes specify installation requirements and restrictions.",
+        "image_path": "my_crops\\region_02_TOP_CONNECTION.png",
+        "image_filename": "region_02_TOP_CONNECTION.png"
+      }
+    },
+    {
+      "image_path": "my_crops\\region_03_BOTTOM_CONNECTION.png",
+      "label": "BOTTOM CONNECTION",
+      "analysis_file": "my_crops\\analysis\\region_03_BOTTOM_CONNECTION_analysis.json",
+      "analysis": {
+        "region_label": "Bottom connection detail showing truss and post connections",
+        "region_type": "section",
+        "structural_members": [
+          {
+            "member_type": "2x6 bracing",
+            "description": "Bracing connection",
+            "dimensions": "2x6",
+            "material": null,
+            "quantity": 2,
+            "location": "Bracing connection section"
+          },
+          {
+            "member_type": "Roof truss",
+            "description": "Bearing directly onto post below",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Roof section"
+          },
+          {
+            "member_type": "6x6 post",
+            "description": "Post supporting roof truss",
+            "dimensions": "6x6",
+            "material": null,
+            "quantity": null,
+            "location": "Post below roof truss"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Wedge anchor",
+            "description": "Anchor at each brace location",
+            "hardware": [
+              "1/2\" dia. x 6\" lg. wedge anchor"
+            ],
+            "specifications": "2 anchors per location",
+            "load_transfer": "Transfers load from brace to structure"
+          },
+          {
+            "connection_type": "Nailed connection",
+            "description": "Truss uplift scab with nailing",
+            "hardware": [
+              "3-1/2\" nails",
+              "Simpson uplift clips"
+            ],
+            "specifications": "20 nails, 10 per side",
+            "load_transfer": "Transfers uplift forces from truss to post"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Plastic",
+            "specification": "Heavy plastic",
+            "description": "Protects truss from ACQ treated wood"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Post spacing",
+            "value": "6\"",
+            "description": "Spacing between truss and post"
+          },
+          {
+            "dimension_type": "Beam notch",
+            "value": "4\"",
+            "description": "Notch for beam ply for 6x6 posts"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Protect truss from ACQ treated wood with heavy plastic (typical).",
+          "Truss uplift scab complete with nailing as shown into truss and post or Simpson uplift clips per truss manufacturer (typical).",
+          "Trusses between post secure uplift scab with (20, 10 per) 3-1/2\" nails or Simpson uplift clips per truss manufacturer (typical).",
+          "Notch one beam ply for 6x6 posts.",
+          "Notch two beam ply's for 6x8 posts."
+        ],
+        "details": [
+          {
+            "detail_type": "Truss bearing detail",
+            "description": "Roof truss bearing directly onto post below"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The section details the bottom connection of a roof truss system, showing the use of 2x6 bracing, 6x6 posts, and specific connection methods including wedge anchors and nailed uplift scabs. Protective measures against ACQ treated wood are specified, and detailed instructions for notching beams for post installation are provided.",
+        "image_path": "my_crops\\region_03_BOTTOM_CONNECTION.png",
+        "image_filename": "region_03_BOTTOM_CONNECTION.png"
+      }
+    },
+    {
+      "image_path": "my_crops\\region_04_TRUSS_BRACING.png",
+      "label": "TRUSS BRACING",
+      "analysis_file": "my_crops\\analysis\\region_04_TRUSS_BRACING_analysis.json",
+      "analysis": {
+        "region_label": "TRUSS BRACING",
+        "region_type": "section/detail",
+        "structural_members": [
+          {
+            "member_type": "Pre-engineered trusses",
+            "description": "Trusses at spacing per plan, designed by others",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "2x4 blocking",
+            "description": "Nailed to strapping",
+            "dimensions": "2x4",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "2x6 overhang framing",
+            "description": "Provided where overhang exceeds 14\"",
+            "dimensions": "2x6",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Roof overhang"
+          },
+          {
+            "member_type": "6x6 posts",
+            "description": "Posts per plan",
+            "dimensions": "6x6",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Below trusses"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "Truss uplift scab with nailing as shown into truss + post or Simpson uplift clips",
+            "hardware": [
+              "3-1/2\" nails",
+              "Simpson uplift clips"
+            ],
+            "specifications": "10 nails per truss",
+            "load_transfer": "Uplift load transfer"
+          },
+          {
+            "connection_type": "Nailed connection",
+            "description": "Fasten gable end truss to top plate",
+            "hardware": [
+              "3-1/2\" nails"
+            ],
+            "specifications": "10 nails",
+            "load_transfer": "Lateral load transfer"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Treated lumber",
+            "specification": "Treated lumber shall be rated",
+            "description": "Used for posts and other structural members"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Blocking spacing",
+            "value": "16\" OC",
+            "description": "2x4 blocking nailed to strapping"
+          },
+          {
+            "dimension_type": "Truss spacing",
+            "value": "Per plan",
+            "description": "Spacing of pre-engineered trusses"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Contractor to notify manufacturer of truss deficiencies.",
+          "Diagonal bracing must be provided on all web members requiring lateral bracing.",
+          "Provide diagonal lateral bracing on roof plan."
+        ],
+        "details": [
+          {
+            "detail_type": "Beam connection detail",
+            "description": "Proposed beam connection detail with uplift scab and nailing"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [
+          {
+            "element_type": "Lateral bracing",
+            "description": "Diagonal bracing on web members and roof plan"
+          }
+        ],
+        "summary": "The drawing details the truss bracing system for a barn, including pre-engineered trusses, 2x4 blocking, and 6x6 posts. Connections are primarily nailed, with specific hardware like Simpson uplift clips. Treated lumber is specified for structural members. Key dimensions include 16\" OC blocking spacing. General notes emphasize the need for diagonal bracing and addressing truss deficiencies.",
+        "image_path": "my_crops\\region_04_TRUSS_BRACING.png",
+        "image_filename": "region_04_TRUSS_BRACING.png"
+      }
+    },
+    {
+      "image_path": "my_crops\\region_05_BASE_CONNECTION.png",
+      "label": "BASE CONNECTION",
+      "analysis_file": "my_crops\\analysis\\region_05_BASE_CONNECTION_analysis.json",
+      "analysis": {
+        "region_label": "Base Connection Detail",
+        "region_type": "detail",
+        "structural_members": [
+          {
+            "member_type": "6x6 Brace",
+            "description": "Diagonal brace connecting to post",
+            "dimensions": "6x6",
+            "material": null,
+            "quantity": null,
+            "location": "Diagonal between posts"
+          },
+          {
+            "member_type": "Post",
+            "description": "Vertical structural member",
+            "dimensions": null,
+            "material": null,
+            "quantity": null,
+            "location": "Vertical, per plan"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed and bolted connection",
+            "description": "Brace connected to strapping and post",
+            "hardware": [
+              "3-1/2\" common spiral nails",
+              "1/2\" dia. threaded rod"
+            ],
+            "specifications": "(4) 3-1/2\" common spiral nails, (2) 1/2\" dia. threaded rod",
+            "load_transfer": "Load transferred through nails and threaded rods"
+          }
+        ],
+        "materials": [],
+        "dimensions": [],
+        "reinforcement": [],
+        "general_notes": [
+          "6x6 brace is to be continuous and end at stud connection to post.",
+          "Do not notch braces into posts.",
+          "Install braces at approximately 45 deg. angles.",
+          "Minimum nail/bolt spacing of 1-1/4\".",
+          "Pre-drill all holes for bolts."
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Foundations per other details (typical)"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing detail shows a base connection with 6x6 braces connected to posts using nails and threaded rods. The braces are installed at approximately 45-degree angles, with specific instructions for nail and bolt spacing. Foundations are referenced to other details.",
+        "image_path": "my_crops\\region_05_BASE_CONNECTION.png",
+        "image_filename": "region_05_BASE_CONNECTION.png"
+      }
+    },
+    {
+      "image_path": "my_crops\\region_06_TITLE_BLOCK.png",
+      "label": "TITLE BLOCK",
+      "analysis_file": "my_crops\\analysis\\region_06_TITLE_BLOCK_analysis.json",
+      "analysis": {
+        "region_label": "Title block for a project titled 'Schoonderwoerd Beef Barn'",
+        "region_type": "title_block",
+        "structural_members": [],
+        "connections": [],
+        "materials": [],
+        "dimensions": [],
+        "reinforcement": [],
+        "general_notes": [],
+        "details": [],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "This is the title block for a project named 'Schoonderwoerd Beef Barn' located at 3867 Road 179, Dublin. The client is Pat Schoonderwoerd. The drawing title is 'Building Sections & Details'. It was drawn by RS and designed by AGRES. The scale is 'As Noted'. The project number is 25-02-188, and the sheet number is S4.0. The date on the drawing is 2025-06-01.",
+        "image_path": "my_crops\\region_06_TITLE_BLOCK.png",
+        "image_filename": "region_06_TITLE_BLOCK.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "region_label": "Ground Floor Plan",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Steel",
+  "structural_members": [
+    {
+      "member_type": "Beam B1",
+      "description": "Steel beam with 1/2\" x 12\" plates",
+      "dimensions": "12\" wide",
+      "material": "Steel",
+      "quantity": null,
+      "location": "Perimeter and interior grid lines"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Bolted connection",
+      "description": "Beam to column connections using bolts",
+      "hardware": [
+        "1/2\" dia bolts"
+      ],
+      "specifications": "Bolts at 12\" on center",
+      "load_transfer": "Transfers load from beams to columns"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Steel",
+      "specification": "Standard structural steel",
+      "description": "Used for beams and columns"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Grid spacing",
+      "value": "8'-0\" OC",
+      "description": "Spacing between grid lines"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "All steel to be standard structural grade.",
+    "Columns exposed to weather must be rated for exterior use."
+  ],
+  "details": [
+    {
+      "detail_type": "Typical floor construction",
+      "description": "5\" concrete slab on grade with reinforcement"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing represents a ground floor plan with a primary focus on steel structural elements. The main structural members include steel beams labeled as B1, which are equipped with 1/2\" x 12\" plates. These beams are distributed along the perimeter and interior grid lines, spaced at 8'-0\" on center. The primary material used throughout the structure is standard structural steel, which is specified for both beams and columns. Connections between beams and columns are bolted, utilizing 1/2\" diameter bolts placed at 12\" on center, ensuring effective load transfer from beams to columns. The plan includes a typical floor construction detail, featuring a 5\" concrete slab on grade with reinforcement. General notes specify that all steel must be of standard structural grade, and columns exposed to weather conditions must be rated for exterior use. The drawing does not specify any particular room type or number, as it focuses on the structural layout. No specific load information or code references are provided in this section. Overall, the plan outlines a robust steel framework designed to support the building's structural integrity, with clear specifications for materials and connections to ensure stability and durability.",
+  "image_path": "trial\\good_screenshots\\S2.0 A.png",
+  "image_filename": "S2.0 A.png"
+}

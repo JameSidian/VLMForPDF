@@ -1,0 +1,76 @@
+{
+  "region_label": "South elevation of a building showing structural and cladding details",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "US truss with a slope of 4:12",
+      "dimensions": "4:12 slope",
+      "material": "Not specified",
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "Brace",
+      "description": "Double 2x6 brace E/W",
+      "dimensions": "2x6",
+      "material": "Not specified",
+      "quantity": 2,
+      "location": "East/West walls"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Used for fascia, eavestrough, vented soffit, and cladding"
+    },
+    {
+      "material_type": "Concrete",
+      "specification": "Existing foundation",
+      "description": "Supports the structure"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building width",
+      "value": "14'-8\"",
+      "description": "Width of the opening"
+    },
+    {
+      "dimension_type": "Building height",
+      "value": "12'-0\"",
+      "description": "Height of the opening"
+    },
+    {
+      "dimension_type": "Overhang",
+      "value": "2'-0\"",
+      "description": "Roof overhang on both sides"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough, and vented soffit per owner",
+    "Prefinished metal cladding per owner",
+    "Existing concrete foundation"
+  ],
+  "details": [],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The south elevation of the building features a prefinished metal cladding and fascia system, with a roof truss having a 4:12 slope. The structure includes a double 2x6 brace on the east and west walls, providing additional support. The building's opening measures 14'-8\" in width and 12'-0\" in height, with a roof overhang of 2'-0\" on both sides. The existing concrete foundation supports the structure, ensuring stability. Prefinished metal is the primary material used for the fascia, eavestrough, vented soffit, and cladding, as specified by the owner. The elevation does not specify any particular room type or section number, focusing instead on the exterior structural and cladding details. The drawing does not include specific connection types or reinforcement details, and no load information or code references are provided. The general notes emphasize the use of prefinished metal materials and the existing concrete foundation. Overall, the elevation provides a clear view of the building's exterior design and structural elements, highlighting the use of metal cladding and the existing foundation's role in supporting the structure.",
+  "image_path": "trial\\good_screenshots\\S3.0 C.png",
+  "image_filename": "S3.0 C.png"
+}

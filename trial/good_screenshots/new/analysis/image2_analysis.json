@@ -1,0 +1,86 @@
+{
+  "region_label": "Ground Floor Plan",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [
+      "S1.0"
+    ],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "Beam",
+      "description": "B1 beams with (2) 2x12 plates & (1) 1.75\" x 11.25\" LVL2 @ 3100fb",
+      "dimensions": "2x12",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Perimeter"
+    },
+    {
+      "member_type": "Column",
+      "description": "C1 columns, 6x8 (P.T.), SPF #2 or better",
+      "dimensions": "6x8",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Perimeter"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Baseplate/Anchors",
+      "description": "Approved Simpson post bracket (galv)",
+      "hardware": [
+        "Simpson post bracket"
+      ],
+      "specifications": "Submit specs for review",
+      "load_transfer": "Anchors columns to foundation"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "SPF #2 or better",
+      "description": "Used for columns and beams"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building dimensions",
+      "value": "50' x 148'-4\"",
+      "description": "Overall building size"
+    },
+    {
+      "dimension_type": "Column spacing",
+      "value": "8'-0\" OC",
+      "description": "Spacing between columns"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Posts exposed to weather must be rated for UCA 1",
+    "Posts buried in ground must be rated for UCA 2"
+  ],
+  "details": [
+    {
+      "detail_type": "Roof construction",
+      "description": "29 Ga. steel roofing, 2x4 strapping @ 24\" OC"
+    },
+    {
+      "detail_type": "Wall construction",
+      "description": "29 Ga. prefin. metal cladding, 2x6 wood studs @ 24\" OC"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The ground floor plan illustrates a structural layout primarily using wood as the main material. The plan features B1 beams constructed with (2) 2x12 plates and (1) 1.75\" x 11.25\" LVL2 at 3100fb, indicating a robust wood beam system. C1 columns are specified as 6x8, made from pressure-treated SPF #2 or better wood, ensuring durability and strength. The columns are anchored using approved Simpson post brackets, with specifications to be submitted for review, ensuring secure load transfer to the foundation. The building dimensions are 50' by 148'-4\", with columns spaced at 8'-0\" on center, providing a regular structural grid. The plan includes detailed notes on construction, such as posts exposed to weather requiring UCA 1 rating and those buried needing UCA 2 rating. Roof construction details specify 29 Ga. steel roofing with 2x4 strapping at 24\" on center, while wall construction involves 29 Ga. prefinished metal cladding and 2x6 wood studs at 24\" on center. The plan also includes a section callout labeled S1.0, indicating further detailed sections elsewhere. Overall, the plan provides a comprehensive overview of the structural elements, materials, and construction details necessary for the ground floor, emphasizing wood as the primary material and ensuring structural integrity through specified connections and construction methods.",
+  "image_path": "trial\\good_screenshots\\new\\image2.png",
+  "image_filename": "image2.png"
+}

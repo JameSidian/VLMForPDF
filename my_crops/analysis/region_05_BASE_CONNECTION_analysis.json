@@ -1,0 +1,56 @@
+{
+  "region_label": "Base Connection Detail",
+  "region_type": "detail",
+  "structural_members": [
+    {
+      "member_type": "6x6 Brace",
+      "description": "Diagonal brace connecting to post",
+      "dimensions": "6x6",
+      "material": null,
+      "quantity": null,
+      "location": "Diagonal between posts"
+    },
+    {
+      "member_type": "Post",
+      "description": "Vertical structural member",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Vertical, per plan"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed and bolted connection",
+      "description": "Brace connected to strapping and post",
+      "hardware": [
+        "3-1/2\" common spiral nails",
+        "1/2\" dia. threaded rod"
+      ],
+      "specifications": "(4) 3-1/2\" common spiral nails, (2) 1/2\" dia. threaded rod",
+      "load_transfer": "Load transferred through nails and threaded rods"
+    }
+  ],
+  "materials": [],
+  "dimensions": [],
+  "reinforcement": [],
+  "general_notes": [
+    "6x6 brace is to be continuous and end at stud connection to post.",
+    "Do not notch braces into posts.",
+    "Install braces at approximately 45 deg. angles.",
+    "Minimum nail/bolt spacing of 1-1/4\".",
+    "Pre-drill all holes for bolts."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Foundations per other details (typical)"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing detail shows a base connection with 6x6 braces connected to posts using nails and threaded rods. The braces are installed at approximately 45-degree angles, with specific instructions for nail and bolt spacing. Foundations are referenced to other details.",
+  "image_path": "my_crops\\region_05_BASE_CONNECTION.png",
+  "image_filename": "region_05_BASE_CONNECTION.png"
+}

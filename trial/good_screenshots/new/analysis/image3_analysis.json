@@ -1,0 +1,73 @@
+{
+  "region_label": "West elevation of a building showing structural and architectural elements.",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "6x6 Diagonal Brace",
+      "description": "Diagonal brace for structural support",
+      "dimensions": "6x6",
+      "material": "Not specified",
+      "quantity": "2",
+      "location": "E/W direction"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Used for fascia, eavestrough, soffit, cladding, and roofing"
+    },
+    {
+      "material_type": "Concrete",
+      "specification": "Existing foundation",
+      "description": "Supports the structure"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Height to roof",
+      "value": "9'-0\"",
+      "description": "From grade to roof"
+    },
+    {
+      "dimension_type": "Height to floor",
+      "value": "0'-0\"",
+      "description": "From grade to floor"
+    },
+    {
+      "dimension_type": "Height to west foundation",
+      "value": "6'-0\"",
+      "description": "From grade to west foundation"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough, and vented soffit per owner.",
+    "Prefinished metal cladding per owner.",
+    "Prefinished metal roofing per owner."
+  ],
+  "details": [
+    {
+      "detail_type": "Curtain wall",
+      "description": "Proposed curtain wall for exterior facade"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing represents the west elevation of a building, highlighting various structural and architectural elements. The primary material used is prefinished metal, which is specified for the fascia, eavestrough, vented soffit, cladding, and roofing, all as per the owner's specifications. The elevation shows a proposed curtain wall system, which is a significant architectural feature. Structurally, the drawing includes two 6x6 diagonal braces oriented in the east-west direction, providing lateral support. The existing concrete foundation is depicted as the base support for the structure. Critical dimensions include a height of 9'-0\" from grade to the roof, 0'-0\" from grade to the floor, and 6'-0\" from grade to the west foundation. General notes emphasize the use of prefinished metal for various components, ensuring a consistent aesthetic and functional design. The drawing does not specify any particular connection types or reinforcement details, focusing instead on the overall elevation and material usage. No specific load information or code references are provided in this elevation view. The drawing serves as a visual guide for the exterior appearance and material application of the building's west side, with an emphasis on metal finishes and structural bracing for stability.",
+  "image_path": "trial\\good_screenshots\\new\\image3.png",
+  "image_filename": "image3.png"
+}

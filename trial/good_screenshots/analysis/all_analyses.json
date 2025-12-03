@@ -1,0 +1,992 @@
+{
+  "source": "trial\\good_screenshots",
+  "total_regions": 12,
+  "analyses": [
+    {
+      "image_path": "trial\\good_screenshots\\S1.0 .png",
+      "label": "S1.0 ",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S1.0 _analysis.json",
+      "analysis": {
+        "region_label": "Foundation plan showing existing foundation details",
+        "region_type": "plan",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Concrete",
+        "structural_members": [
+          {
+            "member_type": "Concrete wall",
+            "description": "Existing 8\" concrete wall to remain",
+            "dimensions": "8\" thick",
+            "material": "Concrete",
+            "quantity": null,
+            "location": "Perimeter of foundation"
+          }
+        ],
+        "connections": [],
+        "materials": [
+          {
+            "material_type": "Concrete",
+            "specification": null,
+            "description": "Used for existing walls and foundation"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Foundation dimensions",
+            "value": "104'-4\" x 60'-4\"",
+            "description": "Overall dimensions of the foundation"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Exterior dimensions taken to outside face of foundation; inside face of exterior cladding (U.N.O.)",
+          "All walls: outside of studs in line with outside face of foundation wall below",
+          "All footings that require step to be verified by owner prior to construction",
+          "All footings to be centered on columns/walls above (U.N.O.)"
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Existing foundation to remain with specified dimensions and notes"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing is a foundation plan labeled 'S1.0', depicting the existing foundation layout. The primary material used is concrete, specifically for the existing 8-inch thick concrete walls that are to remain. The overall dimensions of the foundation are 104 feet 4 inches by 60 feet 4 inches. The plan includes several notes regarding construction practices, such as exterior dimensions being taken to the outside face of the foundation and the requirement for all footings to be centered on columns or walls above unless noted otherwise. There are no specific connection details or reinforcement information provided in this plan. The plan does not indicate any specific room type as it focuses solely on the foundation layout. The foundation plan notes emphasize the importance of verifying footing steps by the owner prior to construction and ensuring that all walls align with the outside face of the foundation wall below. The drawing does not include any section or elevation callouts, indicating that it is strictly a plan view of the foundation. Overall, the plan provides a clear depiction of the existing foundation's dimensions and construction notes, ensuring that the existing structure is maintained as specified.",
+        "image_path": "trial\\good_screenshots\\S1.0 .png",
+        "image_filename": "S1.0 .png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S2.0 A.png",
+      "label": "S2.0 A",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S2.0 A_analysis.json",
+      "analysis": {
+        "region_label": "Ground Floor Plan",
+        "region_type": "plan",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Steel",
+        "structural_members": [
+          {
+            "member_type": "Beam B1",
+            "description": "Steel beam with 1/2\" x 12\" plates",
+            "dimensions": "12\" wide",
+            "material": "Steel",
+            "quantity": null,
+            "location": "Perimeter and interior grid lines"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Bolted connection",
+            "description": "Beam to column connections using bolts",
+            "hardware": [
+              "1/2\" dia bolts"
+            ],
+            "specifications": "Bolts at 12\" on center",
+            "load_transfer": "Transfers load from beams to columns"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Steel",
+            "specification": "Standard structural steel",
+            "description": "Used for beams and columns"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Grid spacing",
+            "value": "8'-0\" OC",
+            "description": "Spacing between grid lines"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "All steel to be standard structural grade.",
+          "Columns exposed to weather must be rated for exterior use."
+        ],
+        "details": [
+          {
+            "detail_type": "Typical floor construction",
+            "description": "5\" concrete slab on grade with reinforcement"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing represents a ground floor plan with a primary focus on steel structural elements. The main structural members include steel beams labeled as B1, which are equipped with 1/2\" x 12\" plates. These beams are distributed along the perimeter and interior grid lines, spaced at 8'-0\" on center. The primary material used throughout the structure is standard structural steel, which is specified for both beams and columns. Connections between beams and columns are bolted, utilizing 1/2\" diameter bolts placed at 12\" on center, ensuring effective load transfer from beams to columns. The plan includes a typical floor construction detail, featuring a 5\" concrete slab on grade with reinforcement. General notes specify that all steel must be of standard structural grade, and columns exposed to weather conditions must be rated for exterior use. The drawing does not specify any particular room type or number, as it focuses on the structural layout. No specific load information or code references are provided in this section. Overall, the plan outlines a robust steel framework designed to support the building's structural integrity, with clear specifications for materials and connections to ensure stability and durability.",
+        "image_path": "trial\\good_screenshots\\S2.0 A.png",
+        "image_filename": "S2.0 A.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S2.0 B.png",
+      "label": "S2.0 B",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S2.0 B_analysis.json",
+      "analysis": {
+        "region_label": "Roof truss framing plan",
+        "region_type": "plan",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Wood",
+        "structural_members": [
+          {
+            "member_type": "Truss",
+            "description": "Roof trusses spanning the entire plan",
+            "dimensions": "Not specified",
+            "material": "Wood",
+            "quantity": "Numerous, covering the entire roof area",
+            "location": "Throughout the roof plan"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Truss connection",
+            "description": "Connections between trusses and supporting elements",
+            "hardware": [
+              "Plates",
+              "Nails"
+            ],
+            "specifications": "Not specified",
+            "load_transfer": "Transfers roof loads to supporting walls"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Wood",
+            "specification": "Not specified",
+            "description": "Used for roof trusses"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Truss spacing",
+            "value": "Not specified",
+            "description": "Spacing between roof trusses"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Roof truss framing plan",
+          "Ensure all trusses are properly aligned and secured"
+        ],
+        "details": [
+          {
+            "detail_type": "Truss layout",
+            "description": "Layout of roof trusses across the plan"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing is a roof truss framing plan, primarily utilizing wood as the main structural material. The plan shows a layout of roof trusses spanning the entire area, designed to support the roof structure. The trusses are connected using plates and nails, ensuring the transfer of roof loads to the supporting walls. Although specific dimensions and spacing are not detailed, the plan indicates a comprehensive arrangement of trusses to cover the roof area effectively. General notes emphasize the importance of proper alignment and securing of trusses. The plan does not specify reinforcement details, load information, or code references, focusing instead on the overall truss layout and connection methods. The drawing serves as a guide for constructing the roof structure, ensuring stability and load distribution across the building.",
+        "image_path": "trial\\good_screenshots\\S2.0 B.png",
+        "image_filename": "S2.0 B.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 .png",
+      "label": "S3.0 ",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 _analysis.json",
+      "analysis": {
+        "region_label": "East elevation of a building structure",
+        "region_type": "elevation",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Steel",
+        "structural_members": [
+          {
+            "member_type": "Column",
+            "description": "Vertical steel columns supporting the structure",
+            "dimensions": "Not specified",
+            "material": "Steel",
+            "quantity": "Multiple, evenly spaced",
+            "location": "Throughout the elevation"
+          },
+          {
+            "member_type": "Roof Purlins",
+            "description": "Horizontal members supporting the roof",
+            "dimensions": "Not specified",
+            "material": "Steel",
+            "quantity": "Multiple, evenly spaced",
+            "location": "Top of the structure"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Welded connection",
+            "description": "Connections between columns and roof purlins",
+            "hardware": [],
+            "specifications": "Not specified",
+            "load_transfer": "Transfers roof loads to columns"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Steel",
+            "specification": "Not specified",
+            "description": "Used for columns and roof purlins"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Building width",
+            "value": "96'-0\"",
+            "description": "Total width of the structure"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Front metal panel siding",
+          "Pre-finished soffit and fascia"
+        ],
+        "details": [
+          {
+            "detail_type": "Wall construction",
+            "description": "Metal panel siding with structural steel framing"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [
+          {
+            "element_type": "Bracing",
+            "description": "Diagonal bracing for lateral stability"
+          }
+        ],
+        "summary": "The drawing represents the east elevation of a building structure primarily constructed with steel. The elevation shows multiple vertical steel columns that provide support to the structure, with roof purlins running horizontally to support the roof. The primary material used in this structure is steel, which is evident in the columns and roof purlins. The building width is specified as 96'-0\". The structure features front metal panel siding and pre-finished soffit and fascia, indicating a focus on durability and aesthetics. Connections between the columns and roof purlins are welded, ensuring a strong and stable load transfer from the roof to the columns. Diagonal bracing is visible, providing lateral stability to the structure. The wall construction detail includes metal panel siding with structural steel framing, highlighting the use of steel as the primary structural material. No specific reinforcement details, load information, or code references are provided in this elevation view. The drawing does not specify any room type or section number, as it is an elevation view. Overall, the structure is designed for stability and strength, utilizing steel as the main material for its structural components.",
+        "image_path": "trial\\good_screenshots\\S3.0 .png",
+        "image_filename": "S3.0 .png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 B.png",
+      "label": "S3.0 B",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 B_analysis.json",
+      "analysis": {
+        "region_label": "North elevation of a building showing structural and architectural details",
+        "region_type": "elevation",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Prefinished metal",
+        "structural_members": [
+          {
+            "member_type": "Double 2x6 brace",
+            "description": "Bracing running east-west",
+            "dimensions": "2x6",
+            "material": "Wood",
+            "quantity": 2,
+            "location": "East-west direction"
+          }
+        ],
+        "connections": [],
+        "materials": [
+          {
+            "material_type": "Concrete",
+            "specification": "Existing concrete foundation",
+            "description": "Foundation material"
+          },
+          {
+            "material_type": "Metal",
+            "specification": "Prefinished metal cladding",
+            "description": "Exterior cladding"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Building width",
+            "value": "24'-0\"",
+            "description": "Width of the building"
+          },
+          {
+            "dimension_type": "Building height",
+            "value": "12'-0\"",
+            "description": "Height of the building"
+          },
+          {
+            "dimension_type": "Overhang",
+            "value": "2'-0\"",
+            "description": "Roof overhang"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Prefinished metal fascia, eavestrough & vented soffit (per owner).",
+          "Prefinished metal cladding (per owner)."
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Existing concrete foundation"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The north elevation of the building showcases a structure with prefinished metal cladding and fascia, indicating a modern exterior finish. The primary material used is prefinished metal, which is specified for both the cladding and fascia. The building features a double 2x6 brace running east-west, providing structural support. The existing concrete foundation supports the structure, ensuring stability. The building measures 24 feet in width and 12 feet in height, with a roof overhang of 2 feet. The elevation does not specify any particular room type, as it focuses on the exterior facade. The drawing includes general notes about the metal fascia, eavestrough, and vented soffit, all specified by the owner. No specific connection types or reinforcement details are visible in this elevation. The elevation provides a clear view of the structural and architectural elements, emphasizing the use of metal for durability and aesthetic appeal. The existing concrete foundation is a critical component, supporting the overall structure. The elevation does not include any load information or code references, focusing instead on the visual and material aspects of the building's exterior.",
+        "image_path": "trial\\good_screenshots\\S3.0 B.png",
+        "image_filename": "S3.0 B.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 C.png",
+      "label": "S3.0 C",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 C_analysis.json",
+      "analysis": {
+        "region_label": "South elevation of a building showing structural and cladding details",
+        "region_type": "elevation",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Prefinished metal",
+        "structural_members": [
+          {
+            "member_type": "Truss",
+            "description": "US truss with a slope of 4:12",
+            "dimensions": "4:12 slope",
+            "material": "Not specified",
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "Brace",
+            "description": "Double 2x6 brace E/W",
+            "dimensions": "2x6",
+            "material": "Not specified",
+            "quantity": 2,
+            "location": "East/West walls"
+          }
+        ],
+        "connections": [],
+        "materials": [
+          {
+            "material_type": "Metal",
+            "specification": "Prefinished",
+            "description": "Used for fascia, eavestrough, vented soffit, and cladding"
+          },
+          {
+            "material_type": "Concrete",
+            "specification": "Existing foundation",
+            "description": "Supports the structure"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Building width",
+            "value": "14'-8\"",
+            "description": "Width of the opening"
+          },
+          {
+            "dimension_type": "Building height",
+            "value": "12'-0\"",
+            "description": "Height of the opening"
+          },
+          {
+            "dimension_type": "Overhang",
+            "value": "2'-0\"",
+            "description": "Roof overhang on both sides"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Prefinished metal fascia, eavestrough, and vented soffit per owner",
+          "Prefinished metal cladding per owner",
+          "Existing concrete foundation"
+        ],
+        "details": [],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The south elevation of the building features a prefinished metal cladding and fascia system, with a roof truss having a 4:12 slope. The structure includes a double 2x6 brace on the east and west walls, providing additional support. The building's opening measures 14'-8\" in width and 12'-0\" in height, with a roof overhang of 2'-0\" on both sides. The existing concrete foundation supports the structure, ensuring stability. Prefinished metal is the primary material used for the fascia, eavestrough, vented soffit, and cladding, as specified by the owner. The elevation does not specify any particular room type or section number, focusing instead on the exterior structural and cladding details. The drawing does not include specific connection types or reinforcement details, and no load information or code references are provided. The general notes emphasize the use of prefinished metal materials and the existing concrete foundation. Overall, the elevation provides a clear view of the building's exterior design and structural elements, highlighting the use of metal cladding and the existing foundation's role in supporting the structure.",
+        "image_path": "trial\\good_screenshots\\S3.0 C.png",
+        "image_filename": "S3.0 C.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 D.png",
+      "label": "S3.0 D",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 D_analysis.json",
+      "analysis": {
+        "region_label": "West elevation of a building structure",
+        "region_type": "elevation",
+        "section_number": null,
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Prefabricated metal",
+        "structural_members": [
+          {
+            "member_type": "Diagonal brace",
+            "description": "2x flat diagonal brace",
+            "dimensions": null,
+            "material": "Metal",
+            "quantity": null,
+            "location": "As per detail"
+          }
+        ],
+        "connections": [],
+        "materials": [
+          {
+            "material_type": "Metal",
+            "specification": "Prefabricated",
+            "description": "Used for roofing and fascia"
+          },
+          {
+            "material_type": "Concrete",
+            "specification": "Existing",
+            "description": "Used for foundation"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Elevation height",
+            "value": "18' - 1\"",
+            "description": "Overall height of the elevation"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Prefabricated metal fascia and roofing as per owner",
+          "Existing concrete foundation"
+        ],
+        "details": [
+          {
+            "detail_type": "Curtain wall",
+            "description": "Proposed curtain wall"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The drawing represents the west elevation of a building structure, primarily utilizing prefabricated metal materials for the roofing and fascia. The elevation is supported by an existing concrete foundation, indicating a stable base for the structure. The overall height of the elevation is 18 feet and 1 inch. Structural members include 2x flat diagonal braces made of metal, which are positioned as per detailed specifications. The proposed curtain wall is a notable feature of this elevation, suggesting an architectural design element. The prefabricated metal roofing and fascia are specified to be installed as per the owner's requirements, ensuring customization and adherence to specific design preferences. The existing concrete foundation provides a robust support system, essential for the stability and durability of the structure. No specific connection types or reinforcement details are visible in this elevation view. The drawing does not specify any room type or section number, as it focuses on the exterior elevation. General notes emphasize the use of prefabricated metal and the existing foundation, highlighting the integration of new and existing structural elements. Overall, the elevation combines modern prefabricated materials with traditional concrete foundations, creating a balanced and functional design.",
+        "image_path": "trial\\good_screenshots\\S3.0 D.png",
+        "image_filename": "S3.0 D.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 E.png",
+      "label": "S3.0 E",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 E_analysis.json",
+      "analysis": {
+        "region_label": "Building section of a proposed barn",
+        "region_type": "section",
+        "section_number": "S4.0",
+        "room_information": {
+          "room_type": "barn",
+          "room_name": "Proposed Barn",
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Steel",
+        "structural_members": [
+          {
+            "member_type": "Truss",
+            "description": "Pre-engineered roof trusses",
+            "dimensions": null,
+            "material": "Steel",
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "Column",
+            "description": "Proposed column as per plan",
+            "dimensions": null,
+            "material": "Steel",
+            "quantity": null,
+            "location": "Vertical support"
+          },
+          {
+            "member_type": "Beam",
+            "description": "Proposed beam as per plan",
+            "dimensions": null,
+            "material": "Steel",
+            "quantity": null,
+            "location": "Horizontal support"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Truss uplift clips",
+            "description": "Truss uplift clips as per truss manufacturer drawings",
+            "hardware": [
+              "clips"
+            ],
+            "specifications": "Typical each end",
+            "load_transfer": "Transfers uplift loads from trusses"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Metal",
+            "specification": "Prefinished",
+            "description": "Fascia, eavestrough, vented soffit"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Truss spacing",
+            "value": "4' OC",
+            "description": "Spacing of roof trusses"
+          },
+          {
+            "dimension_type": "Overhang",
+            "value": "2'-0\"",
+            "description": "Eave overhang"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Install X-bracing on all trusses, lateral bracing as per truss manufacturer engineer.",
+          "Continuous ridge venting per code, install as per manufacturer specifications."
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Existing foundation to remain"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The section labeled 'S4.0' illustrates a building section of a proposed barn. The primary material used is steel, evident in the structural members such as pre-engineered roof trusses, columns, and beams. The trusses are spaced at 4 feet on center, with a 2-foot eave overhang. Prefinished metal is used for fascia, eavestrough, and vented soffit. The drawing specifies the installation of X-bracing on all trusses and lateral bracing as per the truss manufacturer's engineer. Continuous ridge venting is required per code, installed according to manufacturer specifications. Truss uplift clips are used at each end to transfer uplift loads. The existing foundation is to remain, supporting the new structural elements. The section does not specify reinforcement details or load information, focusing instead on the structural layout and connection types. The barn's design emphasizes structural integrity and compliance with manufacturer and code specifications, ensuring stability and durability. The drawing provides a comprehensive view of the barn's structural framework, highlighting key elements and connections necessary for construction.",
+        "image_path": "trial\\good_screenshots\\S3.0 E.png",
+        "image_filename": "S3.0 E.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 F.png",
+      "label": "S3.0 F",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 F_analysis.json",
+      "analysis": {
+        "region_label": "Bracing connection detail showing top and bottom connections",
+        "region_type": "section",
+        "section_number": "S3.0 F",
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Wood",
+        "structural_members": [
+          {
+            "member_type": "2x4 diagonal brace",
+            "description": "Diagonal bracing member",
+            "dimensions": "2x4",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Across the wall section"
+          },
+          {
+            "member_type": "2x4 stud",
+            "description": "Vertical wall stud",
+            "dimensions": "2x4",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Wall section"
+          },
+          {
+            "member_type": "2x4 plate",
+            "description": "Horizontal top and bottom plate",
+            "dimensions": "2x4",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Top and bottom of wall"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "Nailed connection between brace and studs",
+            "hardware": [
+              "3-1/2\" common spiral nails"
+            ],
+            "specifications": "3 nails through brace into each stud",
+            "load_transfer": "Load transferred through nails"
+          },
+          {
+            "connection_type": "Wedge anchor connection",
+            "description": "Anchor connection at brace location",
+            "hardware": [
+              "1/2\" x 4\" wedge anchor"
+            ],
+            "specifications": "Anchor at each brace location",
+            "load_transfer": "Load transferred to foundation"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Wood",
+            "specification": null,
+            "description": "Used for studs, plates, and braces"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Nail spacing",
+            "value": "5-1/2\"",
+            "description": "Minimum nail spacing for braces"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Brace to be continuous and end stud connection to plate",
+          "Do not notch braces into studs",
+          "Install braces at approximately 45 degrees",
+          "Minimum nail spacing of 5-1/2\""
+        ],
+        "details": [
+          {
+            "detail_type": "Bracing connection",
+            "description": "Detail of top and bottom bracing connections with nail and anchor specifications"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The section labeled 'S3.0 F' illustrates a bracing connection detail, focusing on the top and bottom connections of a wall section. The primary material used is wood, specifically for the 2x4 diagonal braces, studs, and plates. The section shows a continuous 2x4 diagonal brace installed at approximately 45 degrees, with specific instructions to avoid notching into studs. The brace is connected to the studs using 3-1/2\" common spiral nails, with three nails driven through the brace into each stud. The top and bottom plates are also 2x4 wood members. A critical connection detail includes the use of 1/2\" x 4\" wedge anchors at each brace location, ensuring stability and load transfer to the foundation. The drawing specifies a minimum nail spacing of 5-1/2\" for the braces. General notes emphasize the continuity of the brace and the importance of proper nail spacing. This section does not specify a particular room type, as it focuses on structural connections rather than interior spaces. The detail provides comprehensive information on the construction and installation of bracing elements, ensuring structural integrity and compliance with design specifications.",
+        "image_path": "trial\\good_screenshots\\S3.0 F.png",
+        "image_filename": "S3.0 F.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 H.png",
+      "label": "S3.0 H",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 H_analysis.json",
+      "analysis": {
+        "region_label": "6x6 Post Wall Bracing",
+        "region_type": "section",
+        "section_number": "S4.0",
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Wood",
+        "structural_members": [
+          {
+            "member_type": "6x6 Brace",
+            "description": "Continuous brace ending in stud connection to post",
+            "dimensions": "6x6",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Throughout the section"
+          },
+          {
+            "member_type": "Post",
+            "description": "Post per plan",
+            "dimensions": null,
+            "material": "Wood",
+            "quantity": null,
+            "location": "Throughout the section"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "4-3 1/2\" common spiral nails into strapping",
+            "hardware": [
+              "spiral nails"
+            ],
+            "specifications": "3 1/2\" common spiral nails",
+            "load_transfer": "Load transferred through nails into strapping"
+          },
+          {
+            "connection_type": "Threaded rod connection",
+            "description": "2-1/2\" dia threaded rod",
+            "hardware": [
+              "threaded rod"
+            ],
+            "specifications": "1/2\" dia",
+            "load_transfer": "Load transferred through threaded rod"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Wood",
+            "specification": null,
+            "description": "Used for braces and posts"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Scale",
+            "value": "3/4\" = 1'-0\"",
+            "description": "Scale of the section drawing"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "6x6 brace is to be continuous and end in stud connection to post.",
+          "Do not notch braces into posts.",
+          "Install braces at approximately 45\u00b0 angles.",
+          "Minimum nail/bolt spacing of 1-1/4\".",
+          "Pre-drill all holes for bolts."
+        ],
+        "details": [
+          {
+            "detail_type": "Foundation detail",
+            "description": "Foundations per other details (typical)"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The section labeled 'S4.0' illustrates a 6x6 post wall bracing system primarily constructed from wood. The main structural members include 6x6 braces and posts, with the braces being continuous and ending in stud connections to the posts. The braces are installed at approximately 45-degree angles, ensuring stability and load transfer. Connections are made using 4-3 1/2\" common spiral nails into strapping and 2-1/2\" diameter threaded rods, which are crucial for load transfer. The drawing specifies that braces should not be notched into posts, and all holes for bolts must be pre-drilled to maintain structural integrity. The section is drawn to a scale of 3/4\" = 1'-0\". Foundation details are referenced to other typical details, indicating a standard approach to foundation construction. The primary material used is wood, which is specified for both the braces and posts. The drawing includes general notes emphasizing the importance of continuous bracing, proper installation angles, and specific spacing for nails and bolts. This section does not specify any room type, as it focuses on structural bracing details rather than interior spaces. Overall, the drawing provides a comprehensive view of the bracing system, highlighting critical construction and connection details necessary for ensuring the structural stability of the wall system.",
+        "image_path": "trial\\good_screenshots\\S3.0 H.png",
+        "image_filename": "S3.0 H.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0 I.png",
+      "label": "S3.0 I",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0 I_analysis.json",
+      "analysis": {
+        "region_label": "Truss Bracing Detail",
+        "region_type": "section",
+        "section_number": "S3.0 I",
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Wood",
+        "structural_members": [
+          {
+            "member_type": "Pre-engineered trusses",
+            "description": "Trusses at specified spacing",
+            "dimensions": "Not specified",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Roof structure"
+          },
+          {
+            "member_type": "2x4 strut",
+            "description": "5'-0\" long at top and bottom",
+            "dimensions": "2x4",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Each truss web member"
+          },
+          {
+            "member_type": "2x4 diagonal brace",
+            "description": "Diagonal bracing",
+            "dimensions": "Not specified",
+            "material": "Wood",
+            "quantity": null,
+            "location": "Truss web"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "Nails used for various connections",
+            "hardware": [
+              "3-1/2\" nails",
+              "6\" nails"
+            ],
+            "specifications": "3-1/2\" nails at various locations",
+            "load_transfer": "Transfers load through nailed connections"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Wood",
+            "specification": "2x4 lumber",
+            "description": "Used for trusses, struts, and bracing"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Truss spacing",
+            "value": "As specified by brace designer",
+            "description": "Spacing of trusses"
+          },
+          {
+            "dimension_type": "Maximum spacing",
+            "value": "48\" maximum",
+            "description": "Spacing as specified by brace designer"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Contractor to notify owner of any truss deficiencies.",
+          "Bracing must be provided as per drawings.",
+          "Permanent lateral bracing to be installed on web members."
+        ],
+        "details": [
+          {
+            "detail_type": "Truss bracing",
+            "description": "Includes struts, diagonal braces, and lateral bracing"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "This section detail labeled 'S3.0 I' illustrates the truss bracing system for a roof structure. The primary material used is wood, specifically 2x4 lumber, which is employed in the construction of pre-engineered trusses, struts, and diagonal braces. The trusses are spaced as specified by the brace designer, with a maximum spacing of 48 inches. The detail includes 2x4 struts that are 5 feet long, positioned at the top and bottom of each truss web member, and 2x4 diagonal braces for additional support. Connections are primarily nailed, using 3-1/2 inch nails at various points to ensure stability and load transfer. The drawing specifies that uplift clips should be provided per the truss manufacturer's design, and toe nailing of trusses to the top plate is required. General notes emphasize the importance of notifying the owner of any truss deficiencies and ensuring that bracing is installed as per the drawings. Permanent lateral bracing is to be installed on web members as indicated. The detail provides comprehensive instructions for the installation and bracing of the trusses, ensuring structural integrity and compliance with design specifications.",
+        "image_path": "trial\\good_screenshots\\S3.0 I.png",
+        "image_filename": "S3.0 I.png"
+      }
+    },
+    {
+      "image_path": "trial\\good_screenshots\\S3.0G.png",
+      "label": "S3.0G",
+      "analysis_file": "trial\\good_screenshots\\analysis\\S3.0G_analysis.json",
+      "analysis": {
+        "region_label": "Proposed beam connection detail",
+        "region_type": "section",
+        "section_number": "S4.0",
+        "room_information": {
+          "room_type": null,
+          "room_name": null,
+          "room_number": null
+        },
+        "plan_callouts": {
+          "section_callouts": [],
+          "elevation_callouts": []
+        },
+        "primary_material": "Treated wood",
+        "structural_members": [
+          {
+            "member_type": "Pre-engineered roof trusses",
+            "description": "Roof trusses as per plan",
+            "dimensions": null,
+            "material": "Treated wood",
+            "quantity": null,
+            "location": "Roof"
+          },
+          {
+            "member_type": "Post",
+            "description": "Post as per plan",
+            "dimensions": null,
+            "material": "Treated wood",
+            "quantity": null,
+            "location": "Below trusses"
+          }
+        ],
+        "connections": [
+          {
+            "connection_type": "Nailed connection",
+            "description": "Truss uplift scab with nailing",
+            "hardware": [
+              "3-1/2\" common spiral nails",
+              "#4 common spikes"
+            ],
+            "specifications": "Minimum nail spacing as shown",
+            "load_transfer": "Uplift clips per truss manufacturer"
+          },
+          {
+            "connection_type": "Simpson post base connection",
+            "description": "Post base per schedule",
+            "hardware": [
+              "Simpson uplift clips"
+            ],
+            "specifications": "Per truss manufacturer",
+            "load_transfer": "Directly onto post below"
+          }
+        ],
+        "materials": [
+          {
+            "material_type": "Wood",
+            "specification": "ACQ treated",
+            "description": "Used for trusses and posts"
+          }
+        ],
+        "dimensions": [
+          {
+            "dimension_type": "Overhang",
+            "value": "As per plan",
+            "description": "Roof truss overhang"
+          }
+        ],
+        "reinforcement": [],
+        "general_notes": [
+          "Protect truss from ACQ treated wood with heavy plastic (typ.)",
+          "Fasteners into treated lumber shall be ACQ rated"
+        ],
+        "details": [
+          {
+            "detail_type": "Beam connection detail",
+            "description": "Proposed beam connection detail with uplift scab and nailing"
+          }
+        ],
+        "load_information": [],
+        "code_references": [],
+        "other_elements": [],
+        "summary": "The section labeled 'S4.0' provides a detailed view of a proposed beam connection, focusing on the structural integration of pre-engineered roof trusses and supporting posts. The primary material used is ACQ treated wood, ensuring durability and resistance to environmental factors. The drawing highlights the use of roof trusses bearing directly onto posts below, with uplift scabs and nailing as specified by the truss manufacturer. Connections are primarily nailed, utilizing 3-1/2\" common spiral nails and #4 common spikes, with minimum nail spacing detailed in the plan. Simpson uplift clips are employed for additional support, ensuring secure load transfer. The posts are anchored using Simpson post bases, with the outside of the post flush with the outside of the concrete, specifically on the curtain side. Protective measures include covering trusses with heavy plastic to prevent ACQ treatment damage. The drawing specifies that fasteners into treated lumber must be ACQ rated, ensuring compatibility and structural integrity. Overhang dimensions are to be determined as per the plan, providing flexibility in design. This section does not specify a particular room type, focusing instead on the structural elements and their connections. Overall, the detail emphasizes robust construction practices, ensuring stability and compliance with manufacturer guidelines.",
+        "image_path": "trial\\good_screenshots\\S3.0G.png",
+        "image_filename": "S3.0G.png"
+      }
+    }
+  ]
+}

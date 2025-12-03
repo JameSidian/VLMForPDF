@@ -1,0 +1,94 @@
+{
+  "region_label": "Section view of a proposed barn structure",
+  "region_type": "section",
+  "section_number": "S4.0",
+  "room_information": {
+    "room_type": "barn",
+    "room_name": "Proposed Barn",
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Pre-engineered roof trusses",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "Beam",
+      "description": "Proposed beam as per plan",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Above columns"
+    },
+    {
+      "member_type": "Column",
+      "description": "Proposed column as per plan",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Supporting beams"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Truss uplift clips",
+      "description": "Truss uplift clips as per truss manufacturer's drawings",
+      "hardware": [
+        "Clips"
+      ],
+      "specifications": "Typical at each end",
+      "load_transfer": "Transfers uplift loads from trusses to structure"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "Not specified",
+      "description": "Used for trusses, beams, and columns"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Truss spacing",
+      "value": "Not specified",
+      "description": "Spacing of roof trusses"
+    },
+    {
+      "dimension_type": "Height to truss",
+      "value": "13'-0\"",
+      "description": "Height from floor to underside of truss"
+    },
+    {
+      "dimension_type": "Column spacing",
+      "value": "2'-0\"",
+      "description": "Spacing between columns"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Install X-bracing on all trusses, lateral bracing as per truss manufacturer's engineer.",
+    "Continuous ridge venting per OBC, install as per manufacturer's specifications.",
+    "Prefinished metal fascia, eavestrough, and vented soffit per owner."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing foundation to remain"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The section view labeled 'S4.0' illustrates the structural details of a proposed barn. The primary material used is wood, evident in the trusses, beams, and columns. The roof structure comprises pre-engineered wood trusses, with uplift clips specified at each end to manage uplift loads. The trusses are supported by wooden beams and columns, with a noted column spacing of 2'-0\". The height from the floor to the underside of the truss is 13'-0\". The existing foundation is to remain, supporting the new structural elements. General notes emphasize the installation of X-bracing on all trusses and lateral bracing as per the truss manufacturer's engineer. Additionally, continuous ridge venting is to be installed per OBC and manufacturer's specifications. Prefinished metal fascia, eavestrough, and vented soffit are specified per the owner's requirements. The drawing does not specify the exact dimensions of the structural members or the spacing of the trusses. The section provides a comprehensive overview of the barn's structural framework, focusing on the integration of pre-engineered trusses and the retention of the existing foundation.",
+  "image_path": "trial\\good_screenshots\\new\\image8.png",
+  "image_filename": "image8.png"
+}

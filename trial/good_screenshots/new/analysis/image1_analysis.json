@@ -1,0 +1,71 @@
+{
+  "region_label": "Roof Truss Framing Plan",
+  "region_type": "plan",
+  "section_number": null,
+  "room_information": {
+    "room_type": "roof",
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "wood",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "Roof trusses spaced evenly across the plan",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": "Numerous, evenly spaced",
+      "location": "Throughout the roof plan"
+    },
+    {
+      "member_type": "2x6 Bracing",
+      "description": "Continuous bracing fastened directly to the top side of truss bottom chord",
+      "dimensions": "2x6",
+      "material": "Wood",
+      "quantity": "Continuous",
+      "location": "Top side of truss bottom chord"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Fasten gable end truss to top plate with nails",
+      "hardware": [
+        "3-1/2\" nails"
+      ],
+      "specifications": "10\" OC",
+      "load_transfer": "Transfers load from truss to top plate"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "Not specified",
+      "description": "Used for trusses and bracing"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Overhang",
+      "value": "2'-0\"",
+      "description": "Overhang dimension at roof edges"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Start installing trusses off this wall.",
+    "Fasten gable end truss to top plate with 3-1/2\" nails @ 10\" OC.",
+    "Fasten gable end truss to each through stud with 3-1/2\" nails (typ. both gable ends)."
+  ],
+  "details": [],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The drawing is a roof truss framing plan, primarily using wood as the structural material. The plan details the layout of roof trusses, which are evenly spaced across the roof area. Continuous 2x6 wood bracing is specified to be fastened directly to the top side of the truss bottom chord, providing additional stability. The trusses are connected to the top plate using 3-1/2\" nails spaced at 10 inches on center, ensuring a secure attachment. The plan includes an overhang dimension of 2 feet at the roof edges. General notes indicate the starting point for truss installation and specify fastening details for gable end trusses. The drawing does not specify any particular reinforcement details, load information, or code references. The plan is focused on the structural layout and connection details necessary for constructing the roof truss system, ensuring proper load transfer and stability. The absence of specific material grades or load ratings suggests a focus on the general arrangement and connection methodology rather than detailed engineering specifications. Overall, the plan provides a clear guide for the installation and connection of roof trusses in a wood-framed structure.",
+  "image_path": "trial\\good_screenshots\\new\\image1.png",
+  "image_filename": "image1.png"
+}

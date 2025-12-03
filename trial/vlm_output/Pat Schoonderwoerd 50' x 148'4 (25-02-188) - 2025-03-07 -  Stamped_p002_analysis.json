@@ -1,0 +1,38 @@
+{
+  "document": {
+    "file": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped.pdf",
+    "file_name": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+    "total_pages": null,
+    "project_type": null,
+    "client": null,
+    "location": null
+  },
+  "page": {
+    "page_number": 2,
+    "page_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_2",
+    "summary": "I'm unable to analyze the image directly. However, I can guide you on how to approach a detailed analysis based on the aspects you're interested in. Here's how you can examine a technical document like a foundation plan:\n\n### 1. DOCUMENT IDENTIFICATION:\n- **Type of Document**: Identify if it’s a foundation plan, structural drawing, etc.\n- **Title and Headers**: Look for any title that indicates the purpose, like \"Foundation Plan.\"\n- **Project Information**: Note down project number, drawing numb...",
+    "overview": {
+      "key_elements": [],
+      "drawing_type": null,
+      "scale": null
+    }
+  },
+  "images": [
+    {
+      "image_id": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_page_2_full",
+      "image_path": "pdf_screenshots\\screenshots6\\Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped_p002.png",
+      "image_type": "full_page",
+      "linked_to_page": 2,
+      "linked_to_pdf": "Pat Schoonderwoerd 50' x 148'4 (25-02-188) - 2025-03-07 -  Stamped",
+      "description": "I'm unable to analyze the image directly. However, I can guide you on how to approach a detailed analysis based on the aspects you're interested in. Here's how you can examine a technical document like a foundation plan:\n\n### 1. DOCUMENT IDENTIFICATION:\n- **Type of Document**: Identify if it’s a foundation plan, structural drawing, etc.\n- **Title and Headers**: Look for any title that indicates the purpose, like \"Foundation Plan.\"\n- **Project Information**: Note down project number, drawing number, revision number, and date if visible.\n- **Company Details**: Check for any company name, designer, or engineer stamps and signatures.\n\n### 2. ALL VISIBLE TEXT:\n- **Headers and Annotations**: Write down any headers, notes, or annotations present.\n- **Dimensions**: List all dimensions and their units (e.g., feet, inches).\n- **Reference Numbers**: Note any codes or reference numbers present, including grid lines.\n- **Tables and Data**: Transcribe any data found in tables, noting column headers and values.\n\n### 3. TECHNICAL CONTENT:\n- **Structural Members**: Identify beams, columns, or other members shown, including their sizes.\n- **Material Specifications**: Look for any stated materials used, such as concrete types or steel grades.\n- **Connection Details**: Note connection types and fasteners used (bolts, welds, etc.).\n- **Load Values**: Document any load values specified.\n\n### 4. STRUCTURAL ELEMENTS AND MEMBERS:\n- **Member Types and Sizes**: Make a detailed list of all identified members and their sizes.\n- **Materials**: Specify the materials suggested for each member.\n- **Locations**: Describe where each member is located within the drawing.\n\n### 5. CONNECTIONS AND JOINTS:\n- **Connection Types**: Note types of joints, such as bolted or welded connections.\n- **Fastener Specifications**: Document details about fasteners like bolt sizes.\n  \n### 6. GRAPHICAL ELEMENTS:\n- **Depictions**: Describe what the drawing shows, for example, layout of foundation.\n- **Scale**: Check if there’s a scale indicated on the drawing.\n- **Symbols**: Analyze any symbols used and their meanings.\n\n### 7. TECHNICAL SPECIFICATIONS:\n- **Load Values**: Document any mentioned load values such as live loads, dead loads, etc.\n- **Material Specifications**: Provide details on materials like strength requirements.\n\n### 8. CONTEXT FOR SEARCH:\n- **Engineering Topic**: Relate this document to engineering disciplines such as civil or structural engineering.\n- **Search Keywords**: Identify keywords for searching related information, such as \"foundation design,\" \"construction drawings,\" etc.\n\nTaking these steps will help you create a comprehensive description and analysis of the document you are examining.",
+      "description_length": 2707,
+      "word_count": 397,
+      "bbox": null
+    }
+  ],
+  "metadata": {
+    "extraction_timestamp": "2025-12-01T20:40:41.106427",
+    "processing_mode": "vlm_text_analysis",
+    "vlm_model": "gpt-4o-mini"
+  }
+}

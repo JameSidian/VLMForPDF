@@ -1,0 +1,101 @@
+{
+  "region_label": "TRUSS BRACING",
+  "region_type": "section/detail",
+  "structural_members": [
+    {
+      "member_type": "Pre-engineered trusses",
+      "description": "Trusses at spacing per plan, designed by others",
+      "dimensions": null,
+      "material": null,
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "2x4 blocking",
+      "description": "Nailed to strapping",
+      "dimensions": "2x4",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Roof"
+    },
+    {
+      "member_type": "2x6 overhang framing",
+      "description": "Provided where overhang exceeds 14\"",
+      "dimensions": "2x6",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Roof overhang"
+    },
+    {
+      "member_type": "6x6 posts",
+      "description": "Posts per plan",
+      "dimensions": "6x6",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Below trusses"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Truss uplift scab with nailing as shown into truss + post or Simpson uplift clips",
+      "hardware": [
+        "3-1/2\" nails",
+        "Simpson uplift clips"
+      ],
+      "specifications": "10 nails per truss",
+      "load_transfer": "Uplift load transfer"
+    },
+    {
+      "connection_type": "Nailed connection",
+      "description": "Fasten gable end truss to top plate",
+      "hardware": [
+        "3-1/2\" nails"
+      ],
+      "specifications": "10 nails",
+      "load_transfer": "Lateral load transfer"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Treated lumber",
+      "specification": "Treated lumber shall be rated",
+      "description": "Used for posts and other structural members"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Blocking spacing",
+      "value": "16\" OC",
+      "description": "2x4 blocking nailed to strapping"
+    },
+    {
+      "dimension_type": "Truss spacing",
+      "value": "Per plan",
+      "description": "Spacing of pre-engineered trusses"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Contractor to notify manufacturer of truss deficiencies.",
+    "Diagonal bracing must be provided on all web members requiring lateral bracing.",
+    "Provide diagonal lateral bracing on roof plan."
+  ],
+  "details": [
+    {
+      "detail_type": "Beam connection detail",
+      "description": "Proposed beam connection detail with uplift scab and nailing"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [
+    {
+      "element_type": "Lateral bracing",
+      "description": "Diagonal bracing on web members and roof plan"
+    }
+  ],
+  "summary": "The drawing details the truss bracing system for a barn, including pre-engineered trusses, 2x4 blocking, and 6x6 posts. Connections are primarily nailed, with specific hardware like Simpson uplift clips. Treated lumber is specified for structural members. Key dimensions include 16\" OC blocking spacing. General notes emphasize the need for diagonal bracing and addressing truss deficiencies.",
+  "image_path": "my_crops\\region_04_TRUSS_BRACING.png",
+  "image_filename": "region_04_TRUSS_BRACING.png"
+}

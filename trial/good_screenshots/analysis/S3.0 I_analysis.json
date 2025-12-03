@@ -1,0 +1,90 @@
+{
+  "region_label": "Truss Bracing Detail",
+  "region_type": "section",
+  "section_number": "S3.0 I",
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Wood",
+  "structural_members": [
+    {
+      "member_type": "Pre-engineered trusses",
+      "description": "Trusses at specified spacing",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Roof structure"
+    },
+    {
+      "member_type": "2x4 strut",
+      "description": "5'-0\" long at top and bottom",
+      "dimensions": "2x4",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Each truss web member"
+    },
+    {
+      "member_type": "2x4 diagonal brace",
+      "description": "Diagonal bracing",
+      "dimensions": "Not specified",
+      "material": "Wood",
+      "quantity": null,
+      "location": "Truss web"
+    }
+  ],
+  "connections": [
+    {
+      "connection_type": "Nailed connection",
+      "description": "Nails used for various connections",
+      "hardware": [
+        "3-1/2\" nails",
+        "6\" nails"
+      ],
+      "specifications": "3-1/2\" nails at various locations",
+      "load_transfer": "Transfers load through nailed connections"
+    }
+  ],
+  "materials": [
+    {
+      "material_type": "Wood",
+      "specification": "2x4 lumber",
+      "description": "Used for trusses, struts, and bracing"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Truss spacing",
+      "value": "As specified by brace designer",
+      "description": "Spacing of trusses"
+    },
+    {
+      "dimension_type": "Maximum spacing",
+      "value": "48\" maximum",
+      "description": "Spacing as specified by brace designer"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Contractor to notify owner of any truss deficiencies.",
+    "Bracing must be provided as per drawings.",
+    "Permanent lateral bracing to be installed on web members."
+  ],
+  "details": [
+    {
+      "detail_type": "Truss bracing",
+      "description": "Includes struts, diagonal braces, and lateral bracing"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "This section detail labeled 'S3.0 I' illustrates the truss bracing system for a roof structure. The primary material used is wood, specifically 2x4 lumber, which is employed in the construction of pre-engineered trusses, struts, and diagonal braces. The trusses are spaced as specified by the brace designer, with a maximum spacing of 48 inches. The detail includes 2x4 struts that are 5 feet long, positioned at the top and bottom of each truss web member, and 2x4 diagonal braces for additional support. Connections are primarily nailed, using 3-1/2 inch nails at various points to ensure stability and load transfer. The drawing specifies that uplift clips should be provided per the truss manufacturer's design, and toe nailing of trusses to the top plate is required. General notes emphasize the importance of notifying the owner of any truss deficiencies and ensuring that bracing is installed as per the drawings. Permanent lateral bracing is to be installed on web members as indicated. The detail provides comprehensive instructions for the installation and bracing of the trusses, ensuring structural integrity and compliance with design specifications.",
+  "image_path": "trial\\good_screenshots\\S3.0 I.png",
+  "image_filename": "S3.0 I.png"
+}

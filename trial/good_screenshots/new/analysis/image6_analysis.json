@@ -1,0 +1,85 @@
+{
+  "region_label": "South elevation of a building showing structural and architectural details",
+  "region_type": "elevation",
+  "section_number": null,
+  "room_information": {
+    "room_type": null,
+    "room_name": null,
+    "room_number": null
+  },
+  "plan_callouts": {
+    "section_callouts": [],
+    "elevation_callouts": []
+  },
+  "primary_material": "Prefinished metal",
+  "structural_members": [
+    {
+      "member_type": "Truss",
+      "description": "UBS truss spanning the width of the building",
+      "dimensions": "Not specified",
+      "material": "Not specified",
+      "quantity": "Not specified",
+      "location": "Top of the structure"
+    },
+    {
+      "member_type": "Brace",
+      "description": "Double 2x6 brace E/W",
+      "dimensions": "2x6",
+      "material": "Not specified",
+      "quantity": "2",
+      "location": "East and West sides"
+    }
+  ],
+  "connections": [],
+  "materials": [
+    {
+      "material_type": "Metal",
+      "specification": "Prefinished",
+      "description": "Used for fascia, eavestrough, soffit, and cladding"
+    },
+    {
+      "material_type": "Concrete",
+      "specification": "Existing foundation",
+      "description": "Foundation of the structure"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension_type": "Building width",
+      "value": "18' - 1\"",
+      "description": "Overall width of the building"
+    },
+    {
+      "dimension_type": "Building height",
+      "value": "19' - 0\"",
+      "description": "Overall height from grade to top of truss"
+    },
+    {
+      "dimension_type": "Door opening",
+      "value": "14'-8\" x 12'-0\" H",
+      "description": "Main door opening dimensions"
+    },
+    {
+      "dimension_type": "Overhang",
+      "value": "2'-0\"",
+      "description": "Roof overhang on both sides"
+    }
+  ],
+  "reinforcement": [],
+  "general_notes": [
+    "Prefinished metal fascia, eavestrough & vented soffit (per owner).",
+    "Prefinished metal cladding (per owner)."
+  ],
+  "details": [
+    {
+      "detail_type": "Foundation detail",
+      "description": "Existing concrete foundation"
+    }
+  ],
+  "load_information": [],
+  "code_references": [],
+  "other_elements": [],
+  "summary": "The south elevation of the building showcases a structure primarily utilizing prefinished metal for its fascia, eavestrough, vented soffit, and cladding, as specified by the owner. The building is supported by an existing concrete foundation. The elevation reveals a UBS truss system at the top, although specific dimensions and materials for the truss are not detailed. The structure includes a significant door opening measuring 14'-8\" wide by 12'-0\" high, centrally located. The roof features a 2'-0\" overhang on both sides, providing additional protection from the elements. Double 2x6 braces are installed on the east and west sides, enhancing structural stability. The overall building width is 18' - 1\", with a total height of 19' - 0\" from grade to the top of the truss. The drawing does not specify connection types or reinforcement details, focusing instead on the architectural and basic structural elements. The use of prefinished metal and existing concrete highlights a blend of durability and aesthetic appeal, suitable for various environmental conditions. The elevation provides a clear view of the structural layout and material usage, essential for understanding the building's design and construction requirements.",
+  "image_path": "trial\\good_screenshots\\new\\image6.png",
+  "image_filename": "image6.png"
+}
